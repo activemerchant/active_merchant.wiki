@@ -8,6 +8,7 @@ h1. Features by Gateway
 
 | *Name* | *Purchase* | *Authorize* | *Capture* | *Void* | *Credit* | *Recurring* | *Card Store* |
 | Authorize.Net | X | X | X | X | X | X | - |
+| Authorize.Net CIM | X | X | X | - | X | - | X |
 | Beanstream.com | X | X | X | - | - | - | - |
 | Braintree | X | X | X | X | - | - | X |
 | CardStream | X | - | - | - | - | - | - |
