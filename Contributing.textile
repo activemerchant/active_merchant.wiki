@@ -34,8 +34,6 @@ Writing file test/unit/gateways/card_stream_test.rb
 Writing file test/remote_tests/remote_card_stream_test.rb
 </pre></code>
 
-Then from here you just want to edit @lib/active_merchant/billing/gateways.rb@ to include your new gateway.
-
 At this point it is a good idea to look at other gateways in @lib/active_merchant/billing/gateways/@ and the remote tests in @test/remote_tests@
 for examples. 
 
