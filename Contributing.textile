@@ -47,7 +47,7 @@ The first step is usually getting a successful `purchase()` with the minimum num
  * @void(identification, options = {})@
  * @credit(money, identification, options = {})@
 
-@money@ is an @Integer@ value in cents. The currency of the transaction is passed in using the @:currency@ option in the options hash.
+@money@ is an @Integer@ value in cents. The currency of the transaction is passed in using the @:currency@ option in the @options@ hash.
 
 h2. Base Gateway Class
 
@@ -150,17 +150,19 @@ The `currency()` method is defined in the base @Gateway@ class, and will use the
 
 There are 3 different addresses you can use.  There are
 @:billing_address@, @:shipping_address@, or you can just pass in @:address@
-and it will be used for both. This is the common pattern to use for
-the address:
-
-<pre><code>
-billing_address = options[:billing_address] || options[:address]
-shipping_address = options[:shipping_address] || billing_address
-</pre></code>
+and it will be used for both. 
 
  * @:billing_address@
  * @:shipping_address@
  * @:address@
+
+This is the common pattern to use for
+the address:
+
+<pre><code>
+billing_address = options[:billing_address] || options[:address]
+shipping_address = options[:shipping_address]
+</pre></code>
 
 
 h3. Address Hash
