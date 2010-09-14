@@ -185,7 +185,7 @@ A complete @options@ hash might be:
 
 <pre><code>
 options = {
-    :order_id => '1',
+   :order_id => '1',
    :ip => '10.0.0.1',
    :customer => 'Cody Fauser',
    :description => '200 Web 2.0 M&Ms',
