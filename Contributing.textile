@@ -25,7 +25,7 @@ svn checkout http://activemerchant.googlecode.com/svn/trunk/active_merchant
 h3. Generating the Gateway Skeleton
 
 Then, from the root directory of
-Active Merchant, run (replace !CardStream with the name of your gateway):
+Active Merchant, run (replace @CardStream@ with the name of your gateway):
 
 <pre><code>
 > script/generate gateway CardStream
@@ -41,11 +41,11 @@ for examples.
 
 The first step is usually getting a successful `purchase()` with the minimum number of required parameters.  Most gateways support some or all of the following operations:
 
- * `purchase(money, creditcard, options = {})`
- * `authorize(money, creditcard, options = {})`
- * `capture(money, identification, options = {})`
- * `void(identification, options = {})`
- * `credit(money, identification, options = {})`
+ * @purchase(money, creditcard, options = {})@
+ * @authorize(money, creditcard, options = {})@
+ * @capture(money, identification, options = {})@
+ * @void(identification, options = {})@
+ * @credit(money, identification, options = {})@
 
 @money@ is an @Integer@ value in cents. The currency of the transaction is passed in using the @:currency@ option in the options hash.
 
