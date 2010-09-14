@@ -4,49 +4,49 @@ h1. Introduction
 
 The following feature matrix shows the supported operations of each ActiveMerchant payment gateway. The table has been auto-generated, and in most cases, gateways that are lacking features can be updated with more functionality. However, some of the payments gateways don't offer the operation at all.
 
-h1. Features by Gateway
+h1. Features be Gateway
 
 | *Name* | *Purchase* | *Authorize* | *Capture* | *Void* | *Credit* | *Recurring* |
-| Authorize.Net | Y | Y | Y | Y | Y | Y |
-| Beanstream.com | Y | Y | Y | N | N | N |
-| Braintree | Y | Y | Y | Y | N | N |
-| CardStream | Y | N | N | N | N | N |
-| CyberSource | Y | Y | Y | Y | Y | N |
-| DataCash | Y | Y | Y | Y | Y | N |
-| Efsnet | Y | Y | Y | Y | Y | N |
-| eWAY | Y | N | N | N | N | N |
-| E-xact | Y | Y | Y | N | Y | N |
-| LinkPoint | Y | Y | Y | Y | Y | Y |
-| Moneris | Y | Y | Y | Y | Y | N |
-| NetRegistry | Y | Y | Y | N | Y | N |
-| NETbilling | Y | Y | Y | N | N | N |
-| PayJunction | Y | Y | Y | Y | Y | Y |
-| PaySecure | Y | N | N | N | N | N |
-| PayPal Express Checkout | Y | Y | Y | Y | Y | N |
-| PayPal Express Checkout | Y | Y | Y | Y | Y | N |
-| PayPal Express Checkout (UK) | Y | Y | Y | Y | Y | N |
-| PayPal Payflow Pro | Y | Y | Y | Y | Y | Y |
-| PayPal Payflow Pro | Y | Y | Y | Y | Y | Y |
-| PayPal Website Payments Pro (UK) | Y | Y | Y | Y | Y | Y |
-| PaymentExpress | Y | Y | Y | N | Y | N |
-| PayPal Express Checkout | Y | Y | Y | Y | Y | N |
-| PayPal Express Checkout | Y | Y | Y | Y | Y | N |
-| PayPal Website Payments Pro (US) | Y | Y | Y | Y | Y | N |
-| PayPal Website Payments Pro (US) | Y | Y | Y | Y | Y | N |
-| Plug'n Pay | Y | Y | Y | Y | Y | N |
-| Protx | Y | Y | Y | Y | Y | N |
-| Psigate | Y | Y | Y | N | Y | N |
-| PSL Payment Solutions | Y | Y | Y | N | N | N |
-| Quickpay | Y | Y | Y | Y | Y | N |
-| Realex | Y | N | N | N | N | N |
-| Sage Payment Solutions | Y | Y | Y | Y | Y | N |
-| SecurePay | Y | N | N | N | N | N |
-| SecurePay | Y | N | N | N | N | Y |
-| SecurePayTech | Y | N | N | N | N | N |
-| SkipJack | Y | Y | Y | Y | Y | N |
-| TransFirst | Y | N | N | N | N | N |
-| TrustCommerce | Y | Y | Y | Y | Y | Y |
-| USA ePay | Y | Y | Y | N | N | N |
-| Verifi | Y | Y | Y | Y | Y | N |
-| ViaKLIX | Y | N | N | N | Y | N |
-| Wirecard | Y | Y | Y | N | N | N |
+| Authorize.Net | X | X | X | X | X | X |
+| Beanstream.com | X | X | X | - | - | - |
+| Braintree | X | X | X | X | - | - |
+| CardStream | X | - | - | - | - | - |
+| CyberSource | X | X | X | X | X | - |
+| DataCash | X | X | X | X | X | - |
+| Efsnet | X | X | X | X | X | - |
+| eWAX | X | - | - | - | - | - |
+| E-xact | X | X | X | - | X | - |
+| LinkPoint | X | X | X | X | X | X |
+| Moneris | X | X | X | X | X | - |
+| NetRegistry | X | X | X | - | X | - |
+| NETbilling | X | X | X | - | - | - |
+| PayJunction | X | X | X | X | X | X |
+| PaySecure | X | - | - | - | - | - |
+| PayPal Express Checkout | X | X | X | X | X | - |
+| PayPal Express Checkout | X | X | X | X | X | - |
+| PayPal Express Checkout (UK) | X | X | X | X | X | - |
+| PayPal Payflow Pro | X | X | X | X | X | X |
+| PayPal Payflow Pro | X | X | X | X | X | X |
+| PayPal Website Payments Pro (UK) | X | X | X | X | X | X |
+| PaymentExpress | X | X | X | - | X | - |
+| PayPal Express Checkout | X | X | X | X | X | - |
+| PayPal Express Checkout | X | X | X | X | X | - |
+| PayPal Website Payments Pro (US) | X | X | X | X | X | - |
+| PayPal Website Payments Pro (US) | X | X | X | X | X | - |
+| Plug'n Pay | X | X | X | X | X | - |
+| Protx | X | X | X | X | X | - |
+| Psigate | X | X | X | - | X | - |
+| PSL Payment Solutions | X | X | X | - | - | - |
+| Quickpay | X | X | X | X | X | - |
+| Realex | X | - | - | - | - | - |
+| Sage Payment Solutions | X | X | X | X | X | - |
+| SecurePay | X | - | - | - | - | - |
+| SecurePay | X | - | - | - | - | X |
+| SecurePayTech | X | - | - | - | - | - |
+| SkipJack | X | X | X | X | X | - |
+| TransFirst | X | - | - | - | - | - |
+| TrustCommerce | X | X | X | X | X | X |
+| USA ePay | X | X | X | - | - | - |
+| Verifi | X | X | X | X | X | - |
+| ViaKLIX | X | - | - | - | X | - |
+| Wirecard | X | X | X | - | - | - |
