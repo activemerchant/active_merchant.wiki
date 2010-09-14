@@ -138,7 +138,7 @@ The options hash can include the following keys:
  * @:email@
  * @:currency@
 
-The reason that the option has has a @:currency@ option is because we are phasing out support for the Money object.  This means that in the future the money amount will always be an Integer in cents, and the currency will be set by the @:currency@ option.
+The reason that the option has a @:currency@ option is because we are phasing out support for the Money object.  This means that in the future the money amount will always be an Integer in cents, and the currency will be set by the @:currency@ option.
 
 The current pattern to use when setting the currency is:
 
