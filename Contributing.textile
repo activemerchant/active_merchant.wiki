@@ -1,10 +1,10 @@
 #summary A quick overview of adding new a new payment gateway to ActiveMerchant
 
-= Introduction =
+h1. Introduction 
 
 This is a brief guide to contributing new payment gateways to Active Merchant.  This guide includes instructions on checking out the source code, developing the new gateway, and finally contributing the new gateway back to the project.
 
-= Developing the Gateway =
+h1. Developing the Gateway
 
 Following is information on coding the new payment gateway.  Also included are some of the common patterns and data structures used by gateways in Active Merchant.
 
@@ -12,15 +12,15 @@ Please note that while some payment gateways use SOAP as the format for communic
 
 It should also be noted that when there is a choice between the implementation of a Name-Value pair API and an XML API that the Name-Value pair API code will usually be faster to develop, more elegant, and smaller in size than equivalent implementation of the XML API.  
 
-== Getting Started ==
+h2. Getting Started
 
-=== Download the Source ===
+h3. Download the Source
 
 {{{
 svn checkout http://activemerchant.googlecode.com/svn/trunk/active_merchant
 }}}
 
-=== Generating the Gateway Skeleton ===
+h3. Generating the Gateway Skeleton
 
 Then, from the root directory of
 Active Merchant, run (replace !CardStream with the name of your gateway):
@@ -47,11 +47,11 @@ The first step is usually getting a successful `purchase()` with the minimum num
 
 `money` is either a [http://dist.leetsoft.com/api/money/ Money object] responding to the two methods `cents` and `currency` or an `Integer` value in cents.  We are removing the support for `money` in the future, so it would be a good idea to pass in integers, and use the `:currency` option for the currency.
 
-== Base Gateway Class ==
+h2. Base Gateway Class
 
 The base Gateway class provides a lot of helpful methods that will save you effort when implementing your gateway.  
 
-=== Setting the Money Format ===
+h3. Setting the Money Format
 
 There are two different styles for formatting amounts in use:
 
@@ -68,7 +68,7 @@ end
 
 Setting the money format allows you to use the `amount()` method defined on the base gateway class.  Simply pass in the amount, either as a `Money` object, or a as an `Integer` value in cents, and the amount will be formatted appopriately.
 
-=== Setting the Default Currency ===
+h3. Setting the Default Currency
 
 You need to set the default currency of the gateway if the gateway supports multiple currencies.  This is done by using the class accessor `default_currency`. For example:
 
@@ -78,7 +78,7 @@ class ProtxGateway < Gateway
 end
 }}}
 
-=== Setting the Gateway's Metadata ===
+h3. Setting the Gateway's Metadata
 
 Each gateway contains metadata, which are available as class accessors. The metadata is needed for generating documentation, and for intelligent display within applications such as [http://shopify.info Shopify].
 
@@ -88,7 +88,7 @@ Each gateway contains metadata, which are available as class accessors. The meta
  * `Gateway.display_name` - sets the name of the gateway for display purposes, such as generating documentation.
  * `Gateway.application_id` - This is the application making calls to the gateway. This is useful for things like the Paypal build notation (BN) id fields.
 
-==== Credit Card Types ====
+h4. Credit Card Types
 
  * `:visa` - Visa
  * `:master` - !MasterCard
@@ -117,7 +117,7 @@ end
 }}}
 
 
-== Options Hash ==
+h2. Options Hash
 
 You shouldn't be inventing new options
 for the options hash that gets passed into the public methods.  Try to
@@ -161,7 +161,7 @@ shipping_address = options[:shipping_address] || billing_address
  * `:address`
 
 
-=== Address Hash ===
+h3. Address Hash
 
 The address is a hash with the following keys:
 
@@ -175,7 +175,7 @@ The address is a hash with the following keys:
  * `:zip`
  * `:phone`
 
-=== Example ===
+h3. Example
 
 A complete options hash might be:
 
@@ -195,17 +195,17 @@ options = {
 }
 }}}
 
-== Testing ==
+h2. Testing
 
 There are two types of unit tests for each gateway.  The first are the normal unit tests, which test the normal functionality of the gateway, and use [http://mocha.rubyforge.org/ Mocha] to stub out any communications with live servers.
 
 The second type are the remote unit tests.  These use real test accounts, if available, and communicate with the test servers of the payments gateway.  These are critical to having confidence in the implementation of the gateway.  If the gateway doesn't have a global public test account then you should remove your private test account credentials from the file before submitting your patch.  We highly discourage submitting patches that don't include these remote tests.
 
-= Contributing Your Gateway =
+h1. Contributing Your Gateway
 
 Now that your gateway is coded and tested you need to submit it back to us for inclusion in the project.
 
-== Creating the patch ==
+h2. Creating the patch
 
 Once you've finished the development of your gateway you need to package it up as a patch and contribute it back for permanent addition to the project. 
 
