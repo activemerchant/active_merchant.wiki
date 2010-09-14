@@ -84,11 +84,11 @@ h3. Setting the Gateway's Metadata
 
 Each gateway contains metadata, which are available as class accessors. The metadata is needed for generating documentation, and for intelligent display within applications such as [http://shopify.info Shopify].
 
- * `Gateway.supported_countries` - sets the countries of _merchants_ the gateway supports.  
- * `Gateway.supported_cardtypes` - sets the card types supported by the gateway. 
- * `Gateway.homepage_url` - sets the homepage URL of the payment gateway.
- * `Gateway.display_name` - sets the name of the gateway for display purposes, such as generating documentation.
- * `Gateway.application_id` - This is the application making calls to the gateway. This is useful for things like the Paypal build notation (BN) id fields.
+ * @Gateway.supported_countries@ - sets the countries of _merchants_ the gateway supports.  
+ * @Gateway.supported_cardtypes@ - sets the card types supported by the gateway. 
+ * @Gateway.homepage_url@ - sets the homepage URL of the payment gateway.
+ * @Gateway.display_name@ - sets the name of the gateway for display purposes, such as generating documentation.
+ * @Gateway.application_id@ - This is the application making calls to the gateway. This is useful for things like the Paypal build notation (BN) id fields.
 
 h4. Credit Card Types
 
