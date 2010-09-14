@@ -231,7 +231,7 @@ git commit -m "Your short but descriptive patch information"
 Once all new files are added to Git you can create your patch, from the root folder of the Active Merchant code:
 
 <pre><code>
-git-format-patch --stdout origin > my_patch_name.patch
+git-format-patch --stdout origin > my_patch_name.diff
 </pre></code>
 
 _This will create the patch in the root directory of your local ActiveMerchant repository._
