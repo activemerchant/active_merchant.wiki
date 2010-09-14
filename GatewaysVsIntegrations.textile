@@ -29,7 +29,8 @@ Again AM assumes that you have already collected billing details excluding CC in
 * Frequently there is then an out of band check back to your site, ie some kind of "IPN" where the payment processor will contact a known URL and pass in all the payment details and ask your application to confirm that these details match the expected amounts, etc.  This gives you a) security against the payment process being subverted and b) notification that the payment process has been completed
 * Finally the payment provider will redirect the customer back to your site at either a success/failure URL of your choice.  This can be used to show a "Payment completed" type message and/or to note that the payment has been completed. Normally give the customer some kind of reference to the transaction at this point in case of any follow questions
 
-!! Key differences
+h2. Key differences
+
 With the gateway there is clearly much more flexibility, but the onus rests on the user application to collect the CC details and to pass the PCI compliance requirements that come along with handling card details (At the minimum these include requiring end to end encryption of all card details and submitting your application for regular PCI compliance scans.  However, these rules are tightening rapidly and the burden of compliance is becoming quite substantial.  
 
 The Integration approach offers quite a number of benefits for the smaller merchant as there are frequently no compliance requirements if you don't touch the card details at all.  Do however note that there are a few hybrid style gateways where you can outsource the actual collection of the card details to the gateway - these are technically Gateways but have low/no PCI compliance requirements.  Paypal Express Checkout is an example and Protx Server would be a potential example (were it implemented in AM)
