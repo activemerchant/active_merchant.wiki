@@ -225,4 +225,4 @@ Once all new files are added to subversion you can create your patch, from the r
 svn diff > my_gateway_patch.diff
 </pre></code>
 
-The you just have to open a new ticket in the the "Active Merchant bug tracker":http://code.google.com/p/activemerchant/issues/entry so that we can apply your code to the project.
+The you just have to open a new ticket in the the "Active Merchant bug tracker":http://jadedpixel.lighthouseapp.com/projects/11599-active-merchant/tickets/new so that we can apply your code to the project.
