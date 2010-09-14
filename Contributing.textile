@@ -181,7 +181,7 @@ The address is a hash with the following keys:
 
 h3. Example
 
-A complete options hash might be:
+A complete @options@ hash might be:
 
 <pre><code>
 options = {
