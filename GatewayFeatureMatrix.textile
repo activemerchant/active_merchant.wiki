@@ -14,7 +14,7 @@ h1. Features by Gateway
 | CyberSource | X | X | X | X | X | - |
 | DataCash | X | X | X | X | X | - |
 | Efsnet | X | X | X | X | X | - |
-| eWAX | X | - | - | - | - | - |
+| eWAY | X | - | - | - | - | - |
 | E-xact | X | X | X | - | X | - |
 | LinkPoint | X | X | X | X | X | X |
 | Moneris | X | X | X | X | X | - |
