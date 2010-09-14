@@ -49,3 +49,4 @@ h1. Features by Gateway
 | USA ePay | Y | Y | Y | N | N | N |
 | Verifi | Y | Y | Y | Y | Y | N |
 | ViaKLIX | Y | N | N | N | Y | N |
+| Wirecard | Y | Y | Y | N | N | N |
