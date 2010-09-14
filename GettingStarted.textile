@@ -1,5 +1,5 @@
 Using AM is fairly straightforward, and the "RDOC":http://activemerchant.rubyforge.org/documentation is fairly comprehensive, however, the following quickstart guide may be helpful:
-(But also see: http://activemerchant.rubyforge.org/ )
+(But also see: "http://activemerchant.rubyforge.org/":http://activemerchant.rubyforge.org/ )
 
 First note that AM is (mostly) unrelated to Rails, it's a payment interface and your application needs to handle the actual collection of customer details and the whole order process.  AM will only help you with interfacing to the payment gateway and taking payments (and interpreting the gateway reply)
 
