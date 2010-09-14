@@ -45,3 +45,6 @@ else
 end
 </pre>
 </code>
+
+Some useful URLs:
+"http://www.codyfauser.com/2008/1/17/paypal-express-payments-with-activemerchant":http://www.codyfauser.com/2008/1/17/paypal-express-payments-with-activemerchant
