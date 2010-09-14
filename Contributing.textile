@@ -179,6 +179,9 @@ The address is a hash with the following keys:
  * @:zip@
  * @:phone@
 
+
+_Note that the Address-Hash does not include the email-address - you have to get that from the normal Options-Hash_
+
 h3. Example
 
 A complete @options@ hash might be:
