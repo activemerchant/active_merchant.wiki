@@ -11,4 +11,4 @@ Some articles of interest:
     * [[GatewaysVsIntegrations]]
     * [[GettingStarted]]
 
-For a great introduction to Active Merchant checkout the "PeepCode ActiveMerchant PDF":http://peepcode.com/products/activemerchant-pdf
+For a great introduction to Active Merchant check out the "PeepCode ActiveMerchant PDF":http://peepcode.com/products/activemerchant-pdf
