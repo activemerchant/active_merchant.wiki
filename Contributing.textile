@@ -119,11 +119,7 @@ end
 
 h2. Options Hash
 
-You shouldn't be inventing new options
-for the options hash that gets passed into the public methods.  Try to
-look at the other gateways for the hash keys they use as options and
-copy those.  This allows the easy substitution of one gateway for
-another.
+You shouldn't be inventing new options for the options hash that gets passed into the public methods.  Try to look at the other gateways for the hash keys they use as options and copy those.  This allows the easy substitution of one gateway for another.
 
 The options hash can include the following keys:
 
