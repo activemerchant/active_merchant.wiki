@@ -1,6 +1,6 @@
 Active Merchant (AM) has two main types of payment flow process
 
-h2.Gateway
+h2. Gateway
 
 The Gateway process is the "normal" process where the application is assumed to have already collected all the customer address and payment details.  The application makes a (secure) direct request to the payment provider and passes these details.  The result from the payment provider will directly indicate success or failure of the transaction against that card.
 
@@ -17,7 +17,7 @@ AM supports several main operations against card details:
 * **Void(identification, options = {})**
 ** Entirely void a transaction.  
 
-h2.Integration
+h2. Integration
 An Integration is something like Paypal standard where the process is essentially to create a carefully crafted post request that we send back to the users browser and they in turn submit that directly to the provider (often using javascript).  The provider will then use those details to charge the customer and redirect back to your site.  Usually there is some form of out of band notification back to your site (eg Paypal IPN) that the payment has been made and amount collected, etc, but at the very least you should be careful to validate that the payment matches expectation and that the payment process has not been subverted.
 
 Again AM assumes that you have already collected billing details excluding CC info.  
