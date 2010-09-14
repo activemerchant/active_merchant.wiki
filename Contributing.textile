@@ -18,7 +18,7 @@ h3. Download the Source
 
 <pre>
 	<code>
-svn checkout http://activemerchant.googlecode.com/svn/trunk/active_merchant
+git clone git://github.com/Shopify/active_merchant.git
 	</code>
 </pre>
 
