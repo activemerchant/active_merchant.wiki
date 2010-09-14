@@ -213,16 +213,25 @@ h2. Creating the patch
 
 Once you've finished the development of your gateway you need to package it up as a patch and contribute it back for permanent addition to the project. 
 
-To create your patch you need to add any new files you've added to subversion by doing:
+To create your patch you need to add any new files you've added to Git by doing:
 
 <pre><code>
-svn add [filename]
+git add [filename]
 </pre></code>
 
-Once all new files are added to subversion you can create your patch, from the root folder of the Active Merchant code:
+Then commit the changes to your local cloned repository with:
+
 
 <pre><code>
-svn diff > my_gateway_patch.diff
+git commit -m "Your short but descriptive patch information"
 </pre></code>
+
+Once all new files are added to Git you can create your patch, from the root folder of the Active Merchant code:
+
+<pre><code>
+git format-patch --stdout origin > my_patch_name.patch
+</pre></code>
+
+_This will create the patch in the root directory of your local ActiveMerchant repository._
 
 The you just have to open a new ticket in the the "Active Merchant bug tracker":http://jadedpixel.lighthouseapp.com/projects/11599-active-merchant/tickets/new so that we can apply your code to the project.
