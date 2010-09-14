@@ -9,7 +9,7 @@ OK, so assuming you have built some application which has somehow captured the c
 <code>
 require 'active_merchant'
 
-amount=1000 #$10.00 in cents
+charge_amount=1000 #$10.00 in cents
 LOGIN_ID = 'your_login_id_here'
 TRANSACTION_KEY = 'your_trans_key_here'
 ActiveMerchant::Billing::Base.mode = :test
