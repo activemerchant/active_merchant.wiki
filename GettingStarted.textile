@@ -42,6 +42,5 @@ if response.success?
 else
  raise StandardError.new( response.message )
 end
-end
 </pre>
 </code>
