@@ -7,4 +7,6 @@ If you are interested in adding support for other gateways please refer to the [
 Some articles of interest:
 
     * [[Contributing]]
-    * [[GatewayFeatureMatrix]] 
+    * [[GatewayFeatureMatrix]]
+
+For a great introduction to Active Merchant checkout the "PeepCode ActiveMerchant PDF":http://peepcode.com/products/activemerchant-pdf
