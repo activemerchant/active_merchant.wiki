@@ -24,8 +24,7 @@ git clone git://github.com/Shopify/active_merchant.git
 
 h3. Generating the Gateway Skeleton
 
-Then, from the root directory of
-Active Merchant, run (replace @CardStream@ with the name of your gateway):
+Then, from the root directory of Active Merchant, run (replace @CardStream@ with the name of your gateway):
 
 <pre><code>
 > script/generate gateway card_stream
@@ -34,8 +33,7 @@ Writing file test/unit/gateways/card_stream_test.rb
 Writing file test/remote_tests/remote_card_stream_test.rb
 </code></pre>
 
-At this point it is a good idea to look at other gateways in @lib/active_merchant/billing/gateways/@ and the remote tests in @test/remote_tests@
-for examples. 
+At this point it is a good idea to look at other gateways in @lib/active_merchant/billing/gateways/@ and the remote tests in @test/remote_tests@ for examples. 
 
 The first step is usually getting a successful `purchase()` with the minimum number of required parameters.  Most gateways support some or all of the following operations:
 
@@ -80,7 +78,7 @@ end
 
 h3. Setting the Gateway's Metadata
 
-Each gateway contains metadata, which are available as class accessors. The metadata is needed for generating documentation, and for intelligent display within applications such as [http://shopify.info Shopify].
+Each gateway contains metadata, which are available as class accessors. The metadata is needed for generating documentation, and for intelligent display within applications such as "Shopify":http://shopify.info.
 
  * @Gateway.supported_countries@ - sets the countries of _merchants_ the gateway supports.  
  * @Gateway.supported_cardtypes@ - sets the card types supported by the gateway. 
@@ -91,7 +89,7 @@ Each gateway contains metadata, which are available as class accessors. The meta
 h4. Credit Card Types
 
  * @:visa@ - Visa
- * @:master@ - !MasterCard
+ * @:master@ - MasterCard
  * @:discover@ - Discover Card
  * @:american_express@ - American Express
  * @:diners_club@ - Diners Club
@@ -142,16 +140,14 @@ options[:currency] || currency(money)
 
 The `currency()` method is defined in the base @Gateway@ class, and will use the currency of the money, if it has one, or return the default currency for the gateway.
 
-There are 3 different addresses you can use.  There are
-@:billing_address@, @:shipping_address@, or you can just pass in @:address@
+There are 3 different addresses you can use.  There are @:billing_address@, @:shipping_address@, or you can just pass in @:address@
 and it will be used for both. 
 
  * @:billing_address@
  * @:shipping_address@
  * @:address@
 
-This is the common pattern to use for
-the address:
+This is the common pattern to use for the address:
 
 <pre><code>
 billing_address = options[:billing_address] || options[:address]
