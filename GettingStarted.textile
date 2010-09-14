@@ -26,6 +26,7 @@ credit_card = ActiveMerchant::Billing::CreditCard.new(
 :year => 2010,
 :first_name => 'Bob',
 :last_name => 'Smith',
+:verification_value => '111', #verification codes are now required
 :type => 'visa'
 )
 
@@ -43,6 +44,7 @@ if response.success?
 else
  raise StandardError.new( response.message )
 end
+end #missing end to if creditcard.valid?
 </pre>
 </code>
 
