@@ -8,5 +8,7 @@ Some articles of interest:
 
     * [[Contributing]]
     * [[GatewayFeatureMatrix]]
+    * [[GatewaysVsIntegrations]]
+    * [[GettingStarted]]
 
 For a great introduction to Active Merchant checkout the "PeepCode ActiveMerchant PDF":http://peepcode.com/products/activemerchant-pdf
