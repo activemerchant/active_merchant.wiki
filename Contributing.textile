@@ -32,7 +32,7 @@ Active Merchant, run (replace @CardStream@ with the name of your gateway):
 Writing file lib/active_merchant/billing/gateways/card_stream.rb
 Writing file test/unit/gateways/card_stream_test.rb
 Writing file test/remote_tests/remote_card_stream_test.rb
-</pre></code>
+</code></pre>
 
 At this point it is a good idea to look at other gateways in @lib/active_merchant/billing/gateways/@ and the remote tests in @test/remote_tests@
 for examples. 
@@ -64,9 +64,9 @@ You set the money format using the class accessor @money_format@. For example:
 class ProtxGateway < Gateway
   self.money_format = :cents
 end
-</pre></code>
+</code></pre>
 
-Setting the money format allows you to use the @amount@ method defined on the base gateway class.  Simply pass in the amount, either as a @Money@ object, or a as an @Integer@ value in cents, and the amount will be formatted appopriately.
+Setting the money format allows you to use the @amount@ method defined on the base gateway class.  Simply pass in the amount, either as a @Money@ object, or a as an @Integer@ value in cents, and the amount will be formatted appropriately.
 
 h3. Setting the Default Currency
 
@@ -76,7 +76,7 @@ You need to set the default currency of the gateway if the gateway supports mult
 class ProtxGateway < Gateway
   self.default_currency = 'GBP'
 end
-</pre></code>
+</code></pre>
 
 h3. Setting the Gateway's Metadata
 
@@ -114,7 +114,7 @@ class AuthorizeNetGateway < Gateway
   self.homepage_url = 'http://www.authorize.net/'
   self.display_name = 'Authorize.net'
 end
-</pre></code>
+</code></pre>
 
 
 h2. Options Hash
@@ -142,7 +142,7 @@ The current pattern to use when setting the currency is:
 
 <pre><code>
 options[:currency] || currency(money)
-</pre></code>
+</code></pre>
 
 The `currency()` method is defined in the base @Gateway@ class, and will use the currency of the money, if it has one, or return the default currency for the gateway.
 
@@ -160,7 +160,7 @@ the address:
 <pre><code>
 billing_address = options[:billing_address] || options[:address]
 shipping_address = options[:shipping_address]
-</pre></code>
+</code></pre>
 
 
 h3. Address Hash
@@ -195,7 +195,7 @@ options = {
      :zip => '90210'
    }
 }
-</pre></code>
+</code></pre>
 
 _Note that the Address-Hash does not include the email-address - you have to supply that with the normal Options-Hash!_
 
@@ -217,20 +217,20 @@ To create your patch you need to add any new files you've added to Git by doing:
 
 <pre><code>
 git add [filename]
-</pre></code>
+</code></pre>
 
 Then commit the changes to your local cloned repository with:
 
 
 <pre><code>
 git commit -m "Your short but descriptive patch information"
-</pre></code>
+</code></pre>
 
 Once all new files are added to Git you can create your patch, from the root folder of the Active Merchant code:
 
 <pre><code>
 git-format-patch --stdout origin > my_patch_name.diff
-</pre></code>
+</code></pre>
 
 _This will create the patch in the root directory of your local ActiveMerchant repository._
 
