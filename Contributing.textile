@@ -28,7 +28,7 @@ Then, from the root directory of
 Active Merchant, run (replace @CardStream@ with the name of your gateway):
 
 <pre><code>
-> script/generate gateway CardStream
+> script/generate gateway card_stream
 Writing file lib/active_merchant/billing/gateways/card_stream.rb
 Writing file test/unit/gateways/card_stream_test.rb
 Writing file test/remote_tests/remote_card_stream_test.rb
