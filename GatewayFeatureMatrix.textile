@@ -4,7 +4,7 @@ h1. Introduction
 
 The following feature matrix shows the supported operations of each ActiveMerchant payment gateway. The table has been auto-generated, and in most cases, gateways that are lacking features can be updated with more functionality. However, some of the payments gateways don't offer the operation at all.
 
-h1. Features be Gateway
+h1. Features by Gateway
 
 | *Name* | *Purchase* | *Authorize* | *Capture* | *Void* | *Credit* | *Recurring* |
 | Authorize.Net | X | X | X | X | X | X |
