@@ -12,3 +12,5 @@ Some articles of interest:
     * [[GettingStarted]]
 
 For a great introduction to Active Merchant check out the "PeepCode ActiveMerchant PDF":http://peepcode.com/products/activemerchant-pdf
+
+See also [[http://www.activemerchant.org]] which has links to the mailing list, etc.
