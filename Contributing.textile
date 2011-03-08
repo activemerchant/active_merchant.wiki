@@ -16,11 +16,9 @@ h2. Getting Started
 
 h3. Download the Source
 
-<pre>
-	<code>
+<pre><code>
 git clone git://github.com/Shopify/active_merchant.git
-	</code>
-</pre>
+</code></pre>
 
 h3. Generating the Gateway Skeleton
 
@@ -130,7 +128,7 @@ The options hash can include the following keys:
  * @:email@
  * @:currency@
 
-The reason that the option has a @:currency@ option is because we are phasing out support for the Money object.  This means that in the future the money amount will always be an Integer in cents, and the currency will be set by the @:currency@ option.
+The reason that the option has a @:currency@ option is because we are phasing out support for the @Money@ object. This means that in the future the money amount will always be an @Integer@ in cents, and the currency will be set by the @:currency@ option.
 
 The current pattern to use when setting the currency is:
 
@@ -138,7 +136,7 @@ The current pattern to use when setting the currency is:
 options[:currency] || currency(money)
 </code></pre>
 
-The `currency()` method is defined in the base @Gateway@ class, and will use the currency of the money, if it has one, or return the default currency for the gateway.
+The @currency()@ method is defined in the base @Gateway@ class, and will use the currency of the money, if it has one, or return the default currency for the gateway.
 
 There are 3 different addresses you can use.  There are @:billing_address@, @:shipping_address@, or you can just pass in @:address@
 and it will be used for both. 
