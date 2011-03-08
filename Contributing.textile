@@ -64,7 +64,7 @@ class ProtxGateway < Gateway
 end
 </code></pre>
 
-Setting the money format allows you to use the @amount@ method defined on the base gateway class.  Simply pass in the amount, either as a @Money@ object, or a as an @Integer@ value in cents, and the amount will be formatted appropriately.
+Setting the money format allows you to use the @amount@ method defined on the base gateway class.  Simply pass in the amount as an @Integer@ value in cents and the amount will be formatted appropriately. Please note that passing a @Money@ object is deprecated and will be removed from a future release.
 
 h3. Setting the Default Currency
 
