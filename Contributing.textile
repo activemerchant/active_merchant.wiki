@@ -225,3 +225,4 @@ git-format-patch --stdout origin > my_patch_name.diff
 _This will create the patch in the root directory of your local ActiveMerchant repository._
 
 Then you just have to open a new ticket in the the "Active Merchant bug tracker":http://jadedpixel.lighthouseapp.com/projects/11599-active-merchant/tickets/new and send us the patch, so that we can apply your code to the project.
+"Credit Card Processing":http://www.switchcommerce.com/products/credit-card-processing/
