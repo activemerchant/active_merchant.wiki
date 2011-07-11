@@ -199,11 +199,17 @@ h1. Contributing Your Gateway
 
 Now that your gateway is coded and tested you need to submit it back to us for inclusion in the project.
 
-h2. Creating the patch
+h2. Creating the Pull Request
 
-Once you've finished the development of your gateway you need to package it up as a patch and contribute it back for permanent addition to the project. 
+Once you've finished the development of your gateway you need to create a pull request and contribute it back for permanent addition to the project. 
 
-To create your patch you need to add any new files you've added to Git by doing:
+First create a branch for your changes with Git:
+
+<pre><code>
+git checkout -b add_new_gateway
+</code></pre>
+
+Next add any of the related files by doing:
 
 <pre><code>
 git add [filename]
@@ -211,17 +217,16 @@ git add [filename]
 
 Then commit the changes to your local cloned repository with:
 
-
 <pre><code>
 git commit -m "Your short but descriptive patch information"
 </code></pre>
 
-Once all new files are added to Git you can create your patch, from the root folder of the Active Merchant code:
+Once all new files are added to Git you can push the branch to github:
 
 <pre><code>
-git-format-patch --stdout origin > my_patch_name.diff
+git push origin add_new_gateway
 </code></pre>
 
-_This will create the patch in the root directory of your local ActiveMerchant repository._
+_This will push the branch with your changes to github._
 
-Then you just have to open a new ticket in the the "Active Merchant bug tracker":http://jadedpixel.lighthouseapp.com/projects/11599-active-merchant/tickets/new and send us the patch, so that we can apply your code to the project.
+Then you just have to log into github, switch to your branch and click the Pull Request button. This will let us know about your changes so that we can apply your code to the project. For more information on pull requests with github check out the "help page on the subject":http://help.github.com/pull-requests/.
