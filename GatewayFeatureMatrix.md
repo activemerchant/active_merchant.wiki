@@ -36,6 +36,7 @@ h1. Features by Gateway
 | Quickpay | X | X | X | X | X | - | X |
 | Realex | X | - | - | - | - | - | - |
 | Sage Payment Solutions | X | X | X | X | X | - | - |
+| Samurai | X | X | X | X | - | - | X |
 | SecurePay | X | - | - | - | - | - | - |
 | SecurePay | X | - | - | - | - | X | - |
 | SecurePayTech | X | - | - | - | - | - | - |
