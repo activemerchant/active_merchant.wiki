@@ -195,6 +195,18 @@ There are two types of unit tests for each gateway.  The first are the normal un
 
 The second type are the remote unit tests.  These use real test accounts, if available, and communicate with the test servers of the payments gateway.  These are critical to having confidence in the implementation of the gateway.  If the gateway doesn't have a global public test account then you should remove your private test account credentials from the file before submitting your patch.  We highly discourage submitting patches that don't include these remote tests.
 
+To run tests : 
+<pre><code>
+bundle install
+bundle exec rake test:units   #Should all be passing
+bundle exec rake test:remote  #Will not pass without updating test/fixtures.yml with credentials
+</code></pre>
+To run a test individually :
+<pre><code>
+bundle exec rake test:units TEST=test/unit/gateways/nab_transact_test.rb
+bundle exec rake test:remote TEST=test/remote/gateways/remote_nab_transact_test.rb
+</code></pre>
+
 h1. Contributing Your Gateway
 
 Now that your gateway is coded and tested you need to submit it back to us for inclusion in the project.
