@@ -41,7 +41,7 @@ h1. Features by Gateway
 | SecurePay | X | - | - | - | - | X | - |
 | SecurePayTech | X | - | - | - | - | - | - |
 | SkipJack | X | X | X | X | X | - | - |
-| Stripe | X | X | - | - | X | X | X |
+| Stripe | X | - | - |X | X | X | X |
 | TransFirst | X | - | - | - | - | - | - |
 | TrustCommerce | X | X | X | X | X | X | X |
 | USA ePay | X | X | X | - | - | - | - |
