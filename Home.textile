@@ -13,4 +13,6 @@ Some articles of interest:
 
 For a great introduction to Active Merchant check out the "PeepCode ActiveMerchant PDF":http://peepcode.com/products/activemerchant-pdf
 
+A blog post about developing integrations (instead of gateways) for a payment provider: "Understanding Active Merchant Integrations":http://blog.kiskolabs.com/post/22374612968/understanding-active-merchant-integrations
+
 See also [[http://www.activemerchant.org]] which has links to the mailing list, etc.
