@@ -22,6 +22,7 @@ h1. Features by Gateway
 | Moneris | X | X | X | X | X | - | - |
 | NetRegistry | X | X | X | - | X | - | - |
 | NETbilling | X | X | X | - | - | - | - |
+| NETBANX by Optimal Payments | X | X | X | X | X | X | X |
 | PayJunction | X | X | X | X | X | X | - |
 | PaySecure | X | - | - | - | - | - | - |
 | PayPal Express Checkout | X | X | X | X | X | - | - |
