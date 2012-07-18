@@ -18,6 +18,7 @@ h3. Download the Source
 
 <pre><code>
 git clone git://github.com/Shopify/active_merchant.git
+bundle install
 </code></pre>
 
 h3. Generating the Gateway Skeleton
