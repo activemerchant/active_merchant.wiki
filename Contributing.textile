@@ -1,4 +1,4 @@
-A quick overview of adding new a new payment gateway to ActiveMerchant
+A quick overview of adding a new payment gateway to ActiveMerchant
 
 h1. Introduction 
 
