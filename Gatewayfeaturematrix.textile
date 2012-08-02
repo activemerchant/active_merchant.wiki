@@ -50,3 +50,4 @@ h1. Features by Gateway
 | Verifi | X | X | X | X | X | - | - |
 | ViaKLIX | X | - | - | - | X | - | - |
 | Wirecard | X | X | X | - | - | - | - |
+| Worldpay | X | X | X | X | X | - | - |
