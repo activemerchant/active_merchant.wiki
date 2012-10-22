@@ -24,13 +24,13 @@ h1. Features by Gateway
 | NETbilling | X | X | X | - | - | - | - |
 | NETBANX by Optimal Payments | X | X | X | X | X | X | X |
 | PayJunction | X | X | X | X | X | X | - |
-| PaySecure | X | - | - | - | - | - | - |
+| PaymentExpress | X | X | X | - | X | - | X |
 | PayPal Express Checkout | X | X | X | X | X | - | - |
 | PayPal Express Checkout (UK) | X | X | X | X | X | - | - |
 | PayPal Payflow Pro | X | X | X | X | X | X | - |
 | PayPal Website Payments Pro (UK) | X | X | X | X | X | X | - |
-| PaymentExpress | X | X | X | - | X | - | X |
 | PayPal Website Payments Pro (US) | X | X | X | X | X | - | - |
+| PaySecure | X | - | - | - | - | - | - |
 | Plug'n Pay | X | X | X | X | X | - | - |
 | Protx | X | X | X | X | X | - | - |
 | Psigate | X | X | X | - | X | - | - |
