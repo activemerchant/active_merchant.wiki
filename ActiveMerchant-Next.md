@@ -15,7 +15,7 @@ See the last item below for example formatting.
         * `ActiveMerchant::Billing::Integration::Lint::Tests`
             * test that the `Notification` implements the `#acknowledge` method
             * test that `Notification#status` returns a string (e.g. 'Complete') instead of a boolean
-     * Could spit out suggestions as well warnings, guiding folks towards better implementations.
+    * Could spit out suggestions as well warnings, guiding folks towards better implementations.
 * Rename the project to `LlamasForEveryone`.
     * Rationale: naming things Active* is so last year
     * Related: issue [#666](https://github.com/Shopify/active_merchant/issues/666)
