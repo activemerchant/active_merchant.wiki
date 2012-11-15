@@ -6,6 +6,9 @@ Of course once someone's ready to actually dig in and make one of these ideas ha
 
 See the last item below for example formatting.
 
+* Condense integrations and their tests into a single file
+    * Rationale: The current file separation doesn't provide value, but rather makes it harder to see how the pieces interact. Also, autoload.
+    * Related: [#117](https://github.com/Shopify/active_merchant/issues/117)
 * Have tests for new gateways to verify implementation conforms to AM standards
     * Rationale: Would help implementors check if their new gateway/integration conforms to the interface ActiveMerchant expects. Also makes life much easier for maintainers trying to merge new implementations.
     * Related: [#116](https://github.com/Shopify/active_merchant/issues/116), [#491](https://github.com/Shopify/active_merchant/issues/491), [ActiveModel::Lint::Tests](https://github.com/rails/rails/blob/master/activemodel/lib/active_model/lint.rb)
