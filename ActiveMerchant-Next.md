@@ -1,0 +1,12 @@
+There are lots of way ActiveMerchant could improve as a framework, and features it could support in the future. Rather than trying to track those in [Issues](https://github.com/Shopify/active_merchant/issues) it seems better to use Issues for active development and put future cross-cutting features/ideas/refactorings/etc. somewhere they can be discussed and maintained without cluttering the Issue tracker. Thus this page.
+
+Of course once someone's ready to actually dig in and make one of these ideas happen, it would move into the Issue tracker for discussion and tracking while it's being implemented. And note that just because something is here doesn't mean it's going to happen, has been agreed to by the ActiveMerchant Core team, etc.
+
+## Proposed Framework Improvements
+
+See the last improvement for an idea on formatting
+
+* Rename the project to `LlamasForEveryone`.
+  * Rationale: naming things Active* is so last year
+  * Related: issue #666
+  * To do this we'll need to rebrand all the things, get everyone to change their code, and make sure no one has a trademark on using Llamas in names. Should be a cinch.
