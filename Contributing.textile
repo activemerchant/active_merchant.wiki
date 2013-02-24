@@ -243,4 +243,4 @@ git push origin add_new_gateway
 
 _This will push the branch with your changes to github._
 
-Then you just have to log into github, switch to your branch and click the Pull Request button. This will let us know about your changes so that we can apply your code to the project. For more information on pull requests with github check out the "help page on the subject":http://help.github.com/pull-requests/.
+Then you just have to log into github, switch to your branch and click the Pull Request button. This will let us know about your changes so that we can apply your code to the project. For more information on pull requests with github check out the "help page on the subject":https://help.github.com/articles/using-pull-requests.
