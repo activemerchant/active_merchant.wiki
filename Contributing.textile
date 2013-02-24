@@ -18,6 +18,7 @@ h3. Download the Source
 
 <pre><code>
 git clone git://github.com/Shopify/active_merchant.git
+cd ./active_merchant
 bundle install
 </code></pre>
 
