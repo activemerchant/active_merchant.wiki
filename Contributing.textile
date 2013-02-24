@@ -58,11 +58,11 @@ There are two different styles for formatting amounts in use:
 
 You set the money format using the class accessor @money_format@. For example:
 
-<pre><code>
+```ruby
 class ProtxGateway < Gateway
   self.money_format = :cents
 end
-</code></pre>
+```
 
 Setting the money format allows you to use the @amount@ method defined on the base gateway class.  Simply pass in the amount as an @Integer@ value in cents and the amount will be formatted appropriately. Please note that passing a @Money@ object is deprecated and will be removed from a future release.
 
@@ -70,11 +70,11 @@ h3. Setting the Default Currency
 
 You need to set the default currency of the gateway if the gateway supports multiple currencies.  This is done by using the class accessor @default_currency@. For example:
 
-<pre><code>
+```ruby
 class ProtxGateway < Gateway
   self.default_currency = 'GBP'
 end
-</code></pre>
+```
 
 h3. Setting the Gateway's Metadata
 
@@ -105,14 +105,14 @@ The Visa Electron, and Visa Delta cards are not in the list because payment gate
 
 Example usage:
 
-<pre><code>
+```ruby
 class AuthorizeNetGateway < Gateway
   self.supported_countries = ['US']
   self.supported_cardtypes = [:visa, :master, :american_express, :discover]
   self.homepage_url = 'http://www.authorize.net/'
   self.display_name = 'Authorize.net'
 end
-</code></pre>
+```
 
 
 h2. Options Hash
@@ -134,9 +134,9 @@ The reason that the option has a @:currency@ option is because we are phasing ou
 
 The current pattern to use when setting the currency is:
 
-<pre><code>
+```ruby
 options[:currency] || currency(money)
-</code></pre>
+```
 
 The @currency()@ method is defined in the base @Gateway@ class, and will use the currency of the money, if it has one, or return the default currency for the gateway.
 
@@ -149,10 +149,10 @@ and it will be used for both.
 
 This is the common pattern to use for the address:
 
-<pre><code>
+```ruby
 billing_address = options[:billing_address] || options[:address]
 shipping_address = options[:shipping_address]
-</code></pre>
+```
 
 
 h3. Address Hash
@@ -173,7 +173,7 @@ h3. Example
 
 A complete @options@ hash might be:
 
-<pre><code>
+```ruby
 options = {
    :order_id => '1',
    :ip => '10.0.0.1',
@@ -187,7 +187,7 @@ options = {
      :zip => '90210'
    }
 }
-</code></pre>
+```
 
 _Note that the Address-Hash does not include the email-address - you have to supply that with the normal Options-Hash!_
 
