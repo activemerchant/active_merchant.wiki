@@ -4,51 +4,53 @@ h1. Introduction
 
 The following feature matrix shows the supported operations of each ActiveMerchant payment gateway. The table has been auto-generated, and in most cases, gateways that are lacking features can be updated with more functionality. However, some of the payments gateways don't offer the operation at all.
 
+When in doubt, the link is for the US version of the gateway.
+
 h1. Features by Gateway
 
 | *Name* | *Purchase* | *Authorize* | *Capture* | *Void* | *Credit* | *Recurring* | *Card Store* |
-| Authorize.Net | X | X | X | X | X | X | - |
-| Authorize.Net CIM | X | X | X | X | X | - | X |
-| Balanced | X | X | X | X | X | - | X |
-| Beanstream.com | X | X | X | - | - | - | X |
-| Braintree | X | X | X | X | - | - | X |
-| CardStream | X | - | - | - | - | - | - |
-| CyberSource | X | X | X | X | X | - | - |
-| DataCash | X | X | X | X | X | - | - |
-| Efsnet | X | X | X | X | X | - | - |
-| eWAY | X | - | - | - | - | - | X |
-| E-xact | X | X | X | - | X | - | - |
-| Fat Zebra | X | - | - | - | X | - | X |
-| LinkPoint | X | X | X | X | X | X | - |
-| Moneris | X | X | X | X | X | - | - |
-| NetRegistry | X | X | X | - | X | - | - |
-| NETbilling | X | X | X | - | - | - | - |
+| "Authorize.net":http://www.authorize.net/ | X | X | X | X | X | X | - |
+| "Authorize.Net CIM":http://www.authorize.net/ | X | X | X | X | X | - | X |
+| "Balanced":https://www.balancedpayments.com/ | X | X | X | X | X | - | X |
+| "Beanstream.com":http://www.beanstream.com/ | X | X | X | - | - | - | X |
+| "Braintree":http://www.braintreepaymentsolutions.com/ | X | X | X | X | - | - | X |
+| "CardStream":http://www.cardstream.com/ | X | - | - | - | - | - | - |
+| "CyberSource":http://www.cybersource.com/ | X | X | X | X | X | - | - |
+| "DataCash":http://www.datacash.com/ | X | X | X | X | X | - | - |
+| "Efsnet":http://www.concordefsnet.com/ | X | X | X | X | X | - | - |
+| "eWAY":http://www.eway.com.au/ | X | - | - | - | - | - | X |
+| "E-xact":http://www.e-xact.com/ | X | X | X | - | X | - | - |
+| "Fat Zebra":https://www.fatzebra.com.au/ | X | - | - | - | X | - | X |
+| "LinkPoint":http://www.linkpoint.com/ | X | X | X | X | X | X | - |
+| "Moneris":http://www.monerisusa.com/ | X | X | X | X | X | - | - |
 | NETBANX by Optimal Payments | X | X | X | X | X | X | X |
-| PayJunction | X | X | X | X | X | X | - |
-| PaymentExpress | X | X | X | - | X | - | X |
-| PayPal Express Checkout | X | X | X | X | X | - | - |
-| PayPal Express Checkout (UK) | X | X | X | X | X | - | - |
-| PayPal Payflow Pro | X | X | X | X | X | X | - |
-| PayPal Website Payments Pro (UK) | X | X | X | X | X | X | - |
-| PayPal Website Payments Pro (US) | X | X | X | X | X | - | - |
-| PaySecure | X | - | - | - | - | - | - |
-| Plug'n Pay | X | X | X | X | X | - | - |
+| "NETbilling":http://www.netbilling.com/ | X | X | X | - | - | - | - |
+| "NetRegistry":http://www.netregistry.com.au/ | X | X | X | - | X | - | - |
+| "PayJunction":http://www.payjunction.com/ | X | X | X | X | X | X | - |
+| "PaymentExpress":http://www.paymentexpress.com/ | X | X | X | - | X | - | X |
+| "PayPal Express Checkout":https://www.paypal.com/cgi-bin/webscr?cmd=xpt/merchant/ExpressCheckoutIntro-outside | X | X | X | X | X | - | - |
+| "PayPal Express Checkout \(UK\)":https://www.paypal.com/cgi-bin/webscr?cmd=xpt/merchant/ExpressCheckoutIntro-outside | X | X | X | X | X | - | - |
+| "PayPal Payflow Pro":https://www.paypal.com/cgi-bin/webscr?cmd=_payflow-pro-overview-outside | X | X | X | X | X | X | - |
+| "PayPal Website Payments Pro \(UK\)":https://www.paypal.com/uk/cgi-bin/webscr?cmd=_wp-pro-overview-outside | X | X | X | X | X | X | - |
+| "PayPal Website Payments Pro \(US\)":https://www.paypal.com/cgi-bin/webscr?cmd=_wp-pro-overview-outside | X | X | X | X | X | - | - |
+| "PaySecure":http://www.commsecure.com.au/paysecure.shtml | X | - | - | - | - | - | - |
+| "Plug'n Pay":http://www.plugnpay.com/ | X | X | X | X | X | - | - |
 | Protx | X | X | X | X | X | - | - |
-| Psigate | X | X | X | - | X | - | - |
-| PSL Payment Solutions | X | X | X | - | - | - | - |
-| Quickpay | X | X | X | X | X | - | X |
-| Realex | X | - | - | - | - | - | - |
-| Sage Payment Solutions | X | X | X | X | X | - | - |
+| "Psigate":http://www.psigate.com/ | X | X | X | - | X | - | - |
+| "PSL Payment Solutions":http://www.paymentsolutionsltd.com/ | X | X | X | - | - | - | - |
+| "Quickpay":http://quickpay.dk/ | X | X | X | X | X | - | X |
+| "Realex":http://www.realexpayments.com/ | X | - | - | - | - | - | - |
+| "Sage Payment Solutions":http://www.sagepayments.com/ | X | X | X | X | X | - | - |
 | Samurai | X | X | X | X | - | - | X |
-| SecurePay | X | - | - | - | - | - | - |
-| SecurePay | X | - | - | - | - | X | - |
-| SecurePayTech | X | - | - | - | - | - | - |
-| SkipJack | X | X | X | X | X | - | - |
-| Stripe | X | - | - |X | X | X | X |
-| TransFirst | X | - | - | - | - | - | - |
-| TrustCommerce | X | X | X | X | X | X | X |
-| USA ePay | X | X | X | - | - | - | - |
-| Verifi | X | X | X | X | X | - | - |
-| ViaKLIX | X | - | - | - | X | - | - |
-| Wirecard | X | X | X | - | - | - | - |
-| Worldpay | X | X | X | X | X | - | - |
+| "SecurePay \(AU\)":http://securepay.com.au/ | X | - | - | - | - | - | - |
+| "SecurePay \(US\)":http://www.securepay.com/ | X | - | - | - | - | X | - |
+| "SecurePayTech":http://www.securepaytech.com/ | X | - | - | - | - | - | - |
+| "SkipJack":http://www.skipjack.com/ | X | X | X | X | X | - | - |
+| "Stripe":https://stripe.com/ | X | - | - |X | X | X | X |
+| "TransFirst":http://www.transfirst.com/ | X | - | - | - | - | - | - |
+| "TrustCommerce":http://www.trustcommerce.com/ | X | X | X | X | X | X | X |
+| "USA ePay":http://www.usaepay.com/ | X | X | X | - | - | - | - |
+| "Verifi":http://www.verifi.com/ | X | X | X | X | X | - | - |
+| "ViaKLIX":http://viaklix.com/ | X | - | - | - | X | - | - |
+| "Wirecard":http://www.wirecard.com/ | X | X | X | - | - | - | - |
+| "Worldpay":http://www.worldpay.com/ | X | X | X | X | X | - | - |
