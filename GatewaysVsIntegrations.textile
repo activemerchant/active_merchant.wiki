@@ -19,7 +19,7 @@ AM supports several main operations against card details:
 
 h2. Integration
 
-An Integration is something like Paypal standard where the process is essentially to create a carefully crafted post request that we send back to the users browser and they in turn submit that directly to the provider (often using javascript).  The provider will then use those details to charge the customer and redirect back to your site.  Usually there is some form of out of band notification back to your site (eg Paypal IPN) that the payment has been made and amount collected, etc, but at the very least you should be careful to validate that the payment matches expectation and that the payment process has not been subverted.
+An Integration is something like Paypal standard where the process is essentially to create a carefully crafted post request that we send back to the user's browser and they in turn submit that directly to the provider (often using javascript).  The provider will then use those details to charge the customer and redirect back to your site.  Usually there is some form of out of band notification back to your site (eg Paypal IPN) that the payment has been made and amount collected, etc, but at the very least you should be careful to validate that the payment matches expectation and that the payment process has not been subverted.
 
 Again AM assumes that you have already collected billing details excluding CC info.  
 
