@@ -14,7 +14,7 @@ h1. Features by Gateway
 | "Balanced":https://www.balancedpayments.com/ | X | X | X | X | X | - | X |
 | "Beanstream.com":http://www.beanstream.com/ | X | X | X | - | - | - | X |
 | "Braintree":http://www.braintreepaymentsolutions.com/ | X | X | X | X | - | - | X |
-| "CardStream":http://www.cardstream.com/ | X | - | - | - | - | - | - |
+| "CardStream":http://www.cardstream.com/ | X | - | - | X | X | - | - |
 | "CyberSource":http://www.cybersource.com/ | X | X | X | X | X | - | - |
 | "DataCash":http://www.datacash.com/ | X | X | X | X | X | - | - |
 | "Efsnet":http://www.concordefsnet.com/ | X | X | X | X | X | - | - |
