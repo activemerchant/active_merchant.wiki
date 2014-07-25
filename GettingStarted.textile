@@ -5,8 +5,7 @@ First note that AM is (mostly) unrelated to Rails, it's a payment interface and 
 
 OK, so assuming you have built some application which has somehow captured the customers billing details and credit card info, a simple example to bill that customer would be as follows:
 
-<pre>
-<code>
+```ruby
 require 'active_merchant'
 
 charge_amount=1000 #$10.00 in cents
@@ -45,8 +44,7 @@ else
  raise StandardError.new( response.message )
 end
 end #missing end to if creditcard.valid?
-</pre>
-</code>
+```
 
 Some useful URLs:
 "http://www.codyfauser.com/2008/1/17/paypal-express-payments-with-activemerchant":http://www.codyfauser.com/2008/1/17/paypal-express-payments-with-activemerchant -- can we get an updated link to the article?
