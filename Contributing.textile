@@ -8,7 +8,7 @@ h1. Developing the Gateway
 
 Following is information on coding the new payment gateway.  Also included are some of the common patterns and data structures used by gateways in Active Merchant.
 
-Please note that while some payment gateways use SOAP as the format for communication, we do not accept any gateways that have a requirement on "soap4r":http://dev.ctor.org/soap4r.  We find that the overhead required in using the soap4r library is greater than just creating the SOAP document by hand using "Builder":http://builder.rubyforge.org.  
+Please note that while some payment gateways use SOAP as the format for communication, we do not accept any gateways that have a requirement on "soap4r":https://github.com/felipec/soap4r.  We find that the overhead required in using the soap4r library is greater than just creating the SOAP document by hand using "Builder":http://builder.rubyforge.org.  
 
 It should also be noted that when there is a choice between the implementation of a Name-Value pair API and an XML API that the Name-Value pair API code will usually be faster to develop, more elegant, and smaller in size than equivalent implementation of the XML API.  
 
