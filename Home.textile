@@ -9,7 +9,7 @@ Some articles of interest:
     * [[Contributing]]
     * [[GatewayFeatureMatrix]]
     * [[GatewaysVsIntegrations]]
-    * [[GettingStarted]]
+    * [[Getting-Started]]
 
 A blog post about developing integrations (instead of gateways) for a payment provider: "Understanding Active Merchant Integrations":http://blog.kiskolabs.com/post/22374612968/understanding-active-merchant-integrations
 
