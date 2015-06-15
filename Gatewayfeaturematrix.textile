@@ -22,6 +22,7 @@ h1. Features by Gateway
 | "E-xact":http://www.e-xact.com/ | X | X | X | - | X | - | - |
 | "Fat Zebra":https://www.fatzebra.com.au/ | X | - | - | - | X | - | X |
 | "LinkPoint":http://www.linkpoint.com/ | X | X | X | X | X | X | - |
+| "MONEI":http://www.monei.net/ | X | X | X | X | - | - | - |
 | "Moneris":http://www.monerisusa.com/ | X | X | X | X | X | - | - |
 | NETBANX by Optimal Payments | X | X | X | X | X | X | X |
 | "NETbilling":http://www.netbilling.com/ | X | X | X | - | - | - | - |
