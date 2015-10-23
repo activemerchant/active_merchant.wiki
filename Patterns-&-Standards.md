@@ -12,7 +12,7 @@ This is the bare minimum API for a gateway to support, and consists of a single 
 def purchase(amount, payment_method, options={}) #=> Response
 ```
 
-This method is expected to authorize payment and transparently trigger eventual settlement. Preferably it is implemented as a single call to the gateway, but it can also be implemented as chained [`authorize` and `capture`](#authorize-capture-void) calls.
+This method is expected to authorize payment and transparently trigger eventual settlement. Preferably it is implemented as a single call to the gateway, but it can also be implemented as chained [`authorize` and `capture`](#authorizecapturevoid) calls.
 
 Arguments:
 - [`amount`](#amount)
