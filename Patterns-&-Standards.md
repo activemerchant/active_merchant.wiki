@@ -9,15 +9,78 @@ Currently this document is broken down by public API - where each API can potent
 This is the bare minimum API for a gateway to support, and consists of a single call:
 
 ```ruby
-def purchase(amount, payment_method, options={})
+def purchase(amount, payment_method, options={}) #=> Response
 ```
 
-This method is expected to authorize payment and transparently trigger eventual settlement. Preferably it is implemented as a single call to the gateway, but it can also be implemented as chained `authorize` and `capture` calls.
+This method is expected to authorize payment and transparently trigger eventual settlement. Preferably it is implemented as a single call to the gateway, but it can also be implemented as chained [`authorize` and `capture`](#authorize-capture-void) calls.
 
 Arguments:
 - [`amount`](#amount)
 - [`payment_method`](#payment_method)
 - [`options`](#options)
+
+### `authorize`/`capture`/`void`
+
+`authorize` should authorize funds on a payment instrument that will not be settled without a following call to `capture` within some finite period of time. When implementing this API, `authorize` and `capture` are both required. `void` is an optional (but highly recommended) supplement to this API that should immediately cancel an authorized charge, clearing it off of the underlying payment instrument without waiting for expiration.
+
+```ruby
+def authorize(amount, payment_method, options={}) #=> Response
+def capture(amount, identifier, options={}) #=> Response
+def void(identifier, options={}) #=> Response
+```
+
+Arguments:
+- [`amount`](#amount)
+- [`payment_method`](#payment_method)
+- [`identifier`](#identifier)
+- [`options`](#options)
+
+Details:
+
+#### `capture`
+
+Partial captures, if supported by the gateway, are achieved by passing an `amount`. Not passing an amount to `capture` should always cause the full amount of the initial authorization to be captured.
+
+If the gateway does not support partial captures, calling `capture` with an amount other than `nil` should raise an error indicating partial capture is not supported.
+
+### `refund`
+
+Cancels settlement or returns funds as appropriate for a referenced prior `purchase` or `capture`.
+
+```ruby
+def refund(amount, identifier, options={}) #=> Response
+```
+
+### `verify`
+
+When supported by the payment method, verifies that the instrument is valid.
+
+```ruby
+def verify(payment_method, options={}) #=> Response
+```
+
+Ideally this will be implemented for credit cards as a zero dollar authorization. Unfortunately, many gateways do not support zero dollar authorizations, in which case this should be implemented as an `authorize` immediately followed by a `void`.
+
+### `store`/`unstore`
+
+Tokenizes a supported payment method in the gateway's vault. *ActiveMerchant treats all tokenization as a simple `token -> payment method` mapping.* If the gateway conflates tokenization with customer management, ActiveMerchant should hide all customer management and any customer identifier(s) within the token returned.
+
+```ruby
+def store(payment_method, options={}) #=> Response
+def unstore(token, options={}) #=> Response
+```
+
+#### `store`
+
+It's critical that `store` returns a token that can be used against `purchase` and `authorize`. Currently the standard is to return the token in the `Response#authorization` field.
+
+### `general_credit`
+
+Puts funds directly on to a supported payment method. Typically hard to get approval for usage.
+
+```ruby
+def general_credit(amount, payment_method, options={}) #=> Response
+```
 
 ## Standard Arguments
 
@@ -33,8 +96,8 @@ Currently supported instruments:
 
 - `CreditCard`: As per above, a raw credit card, including a PAN at a minimum.
 - `BankAccount`: Checking account information, for echeck transactions.
-- `String`: Representation of a payment method tokenized via [`store`](#store)
-- `String`: Representation of a previous transaction that can be transacted against ("reference transaction")
+- `String`/[`token`](#token): Representation of a payment method tokenized via [`store`](#store)
+- `String`/[`identifier`](#identifier): Representation of a previous transaction that can be transacted against ("reference transaction")
 
 ### `options`
 
@@ -45,5 +108,6 @@ Gateway-specific options hash, that nevertheless has some standard keys:
 - `:ip`
 - `:email`
 - `:order_id`
+- `:currency`
 
 Beyond the standard keys, *optional* additional information can be included from the options hash in the gateway request.
