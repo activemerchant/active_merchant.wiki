@@ -35,8 +35,6 @@ Arguments:
 - [`identifier`](#identifier)
 - [`options`](#options)
 
-Details:
-
 #### `capture`
 
 Partial captures, if supported by the gateway, are achieved by passing an `amount`. Not passing an amount to `capture` should always cause the full amount of the initial authorization to be captured.
@@ -51,15 +49,24 @@ Cancels settlement or returns funds as appropriate for a referenced prior `purch
 def refund(amount, identifier, options={}) #=> Response
 ```
 
+Arguments:
+- [`amount`](#amount)
+- [`identifier`](#identifier)
+- [`options`](#options)
+
 ### `verify`
 
 When supported by the payment method, verifies that the instrument is valid.
+
+Ideally this will be implemented for credit cards as a zero dollar authorization. Unfortunately, many gateways do not support zero dollar authorizations, in which case this should be implemented as an `authorize` immediately followed by a `void`.
 
 ```ruby
 def verify(payment_method, options={}) #=> Response
 ```
 
-Ideally this will be implemented for credit cards as a zero dollar authorization. Unfortunately, many gateways do not support zero dollar authorizations, in which case this should be implemented as an `authorize` immediately followed by a `void`.
+Arguments:
+- [`payment_method`](#payment_method)
+- [`options`](#options)
 
 ### `store`/`unstore`
 
@@ -70,17 +77,27 @@ def store(payment_method, options={}) #=> Response
 def unstore(token, options={}) #=> Response
 ```
 
+Arguments:
+- [`payment_method`](#payment_method)
+- [`token`](#token)
+- [`options`](#options)
+
 #### `store`
 
 It's critical that `store` returns a token that can be used against `purchase` and `authorize`. Currently the standard is to return the token in the `Response#authorization` field.
 
 ### `general_credit`
 
-Puts funds directly on to a supported payment method. Typically hard to get approval for usage.
+Puts funds directly onto a supported payment method. Typically hard to get approval for usage.
 
 ```ruby
 def general_credit(amount, payment_method, options={}) #=> Response
 ```
+
+Arguments:
+- [`amount`](#amount)
+- [`payment_method`](#payment_method)
+- [`options`](#options)
 
 ## Standard Arguments
 
