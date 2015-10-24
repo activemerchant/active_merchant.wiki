@@ -86,7 +86,7 @@ Arguments:
 
 It's critical that `store` returns a token that can be used against `purchase` and `authorize`. Currently the standard is to return the token in the `Response#authorization` field.
 
-### `general_credit`
+### `credit`
 
 Puts funds directly onto a supported payment method. Typically hard to get approval for usage.
 
