@@ -68,13 +68,14 @@ Arguments:
 - [`payment_method`](#payment_method)
 - [`options`](#options)
 
-### `store`/`unstore`
+### `store`/`unstore`/`update`
 
-Tokenizes a supported payment method in the gateway's vault. *ActiveMerchant treats all tokenization as a simple `token -> payment method` mapping.* If the gateway conflates tokenization with customer management, ActiveMerchant should hide all customer management and any customer identifier(s) within the token returned.
+Tokenizes a supported payment method in the gateway's vault. *ActiveMerchant treats all tokenization as a simple `token -> payment method` mapping.* If the gateway conflates tokenization with customer management, ActiveMerchant should hide all customer management and any customer identifier(s) within the token returned. It's certainly legitimate to have a library that interacts with all the features in a gateway's vault, but ActiveMerchant is not the right place for it.
 
 ```ruby
 def store(payment_method, options={}) #=> Response
 def unstore(token, options={}) #=> Response
+def update(token, payment_method, options={}) #=> Response
 ```
 
 Arguments:
@@ -85,6 +86,10 @@ Arguments:
 #### `store`
 
 It's critical that `store` returns a token that can be used against `purchase` and `authorize`. Currently the standard is to return the token in the `Response#authorization` field.
+
+#### `update`
+
+While it's OK to pass along basic customer information for update in the options to this call, it is only designed to support the case of wanting to change/update the payment method mapped to a token. It's critical that the token is the token returned from `store`, and that the call fails if not passed a payment method.
 
 ### `credit`
 
