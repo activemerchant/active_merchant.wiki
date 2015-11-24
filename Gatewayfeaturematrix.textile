@@ -54,4 +54,4 @@ h1. Features by Gateway
 | "Verifi":http://www.verifi.com/ | X | X | X | X | X | - | - |
 | "ViaKLIX":http://viaklix.com/ | X | - | - | - | X | - | - |
 | "Wirecard":http://www.wirecard.com/ | X | X | X | - | - | - | - |
-| "Worldpay":http://www.worldpay.com/ | X | X | X | X | X | - | - |
+| "Worldpay":http://www.worldpay.com/ | X | X | X | X | X | X | - |
