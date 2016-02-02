@@ -24,7 +24,7 @@ bundle install
 
 h3. Generating the Gateway Skeleton
 
-Then, from the root directory of Active Merchant, run (replace @CardStream@ with the name of your gateway):
+All new gateways should use the gateway generator to create their implementation. From the root directory of Active Merchant, run (replace @CardStream@ with the name of your gateway):
 
 <pre><code>
 > script/generate gateway card_stream
@@ -35,15 +35,24 @@ Writing file test/remote_tests/remote_card_stream_test.rb
 
 At this point it is a good idea to look at other gateways in @lib/active_merchant/billing/gateways/@ and the remote tests in @test/remote_tests@ for examples. 
 
-The first step is usually getting a successful `purchase()` with the minimum number of required parameters.  Most gateways support some or all of the following operations:
+The first step is usually getting a successful `purchase()` with the minimum number of required parameters.  Most gateways support some or all of the following operations, and the adapter should strive to implement all of them:
 
  * @purchase(money, creditcard, options = {})@
  * @authorize(money, creditcard, options = {})@
  * @capture(money, identification, options = {})@
  * @void(identification, options = {})@
  * @credit(money, identification, options = {})@
+ * @store(creditcard, options = {})@
 
 @money@ is an @Integer@ value in cents. The currency of the transaction is passed in using the @:currency@ option in the @options@ hash.
+
+h3. Other methods
+
+There are also several other methods part of an adapter's public API that should be implemented, where possible. These include:
+
+ * @verify(creditcard, options = {})@ which verifies that a credit card is valid either by running and voiding a small-amount auth transaction, or invoking a gateway's verify feature if it's directly supported.
+ * @scrub(transcript)@ which, given a text representation of the HTTP request/response to the gateway, replaces any sensitive values like the PAN, CVV, and gateway credentials with `[FILTERED]`.
+* @supports_scrubbing?@ returns @true@ if @scrub@ is implemented.
 
 h2. Base Gateway Class
 
@@ -78,7 +87,7 @@ end
 
 h3. Setting the Gateway's Metadata
 
-Each gateway contains metadata, which are available as class accessors. The metadata is needed for generating documentation, and for intelligent display within applications such as "Shopify":http://shopify.info.
+Each gateway contains metadata, which are available as class accessors. The metadata is needed for generating documentation, and for intelligent display within applications such as "Shopify":http://shopify.info. Please determine these values from the gateway documentation or by contacting their support directly.
 
  * @Gateway.supported_countries@ - sets the countries of _merchants_ the gateway supports.  
  * @Gateway.supported_cardtypes@ - sets the card types supported by the gateway. 
@@ -113,7 +122,6 @@ class AuthorizeNetGateway < Gateway
   self.display_name = 'Authorize.net'
 end
 ```
-
 
 h2. Options Hash
 
@@ -153,7 +161,6 @@ This is the common pattern to use for the address:
 billing_address = options[:billing_address] || options[:address]
 shipping_address = options[:shipping_address]
 ```
-
 
 h3. Address Hash
 
@@ -197,13 +204,16 @@ There are two types of unit tests for each gateway.  The first are the normal un
 
 The second type are the remote unit tests.  These use real test accounts, if available, and communicate with the test servers of the payments gateway.  These are critical to having confidence in the implementation of the gateway.  If the gateway doesn't have a global public test account then you should remove your private test account credentials from the file before submitting your patch.  We highly discourage submitting patches that don't include these remote tests.
 
-To run tests : 
+To run tests: 
+
 <pre><code>
 bundle install
 bundle exec rake test:units   #Should all be passing
 bundle exec rake test:remote  #Will not pass without updating test/fixtures.yml with credentials
 </code></pre>
-To run a test individually :
+
+To run a test individually:
+
 <pre><code>
 bundle exec rake test:units TEST=test/unit/gateways/nab_transact_test.rb
 bundle exec rake test:remote TEST=test/remote/gateways/remote_nab_transact_test.rb
@@ -244,3 +254,16 @@ git push origin add_new_gateway
 _This will push the branch with your changes to github._
 
 Then you just have to log into github, switch to your branch and click the Pull Request button. This will let us know about your changes so that we can apply your code to the project. For more information on pull requests with github check out the "help page on the subject":https://help.github.com/articles/using-pull-requests.
+
+h2. Miscellaneous
+
+All submissions should:
+
+- Include `test/fixtures.yml` if the gateway's test credentials are shareable (recommended)
+- Must have unit tests and functional remote tests
+- Remote tests for a gateway should cover all supported transaction methods (auth, purchase, capture, refund, void, verify, store and scrub) and validate critical response formats such as charge amounts
+- Your code should support all the Ruby versions and ActiveSupport versions we have enabled on Travis CI
+- No new gem dependencies will be accepted.
+- **XML**: use Nokogiri for generating and parsing XML.
+- **JSON**: use `JSON` in the standard library to parse and generate JSON.
+- Do not update the CHANGELOG, or the `ActiveMerchant::VERSION` constant.
