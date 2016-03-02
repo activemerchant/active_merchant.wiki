@@ -47,7 +47,7 @@ h1. Features by Gateway
 | "SecurePay \(US\)":http://www.securepay.com/ | X | - | - | - | - | X | - |
 | "SecurePayTech":http://www.securepaytech.com/ | X | - | - | - | - | - | - |
 | "SkipJack":http://www.skipjack.com/ | X | X | X | X | X | - | - |
-| "Stripe":https://stripe.com/ | X | - | - |X | X | X | X |
+| "Stripe":https://stripe.com/ | X | X | X | X | X | X | X |
 | "TransFirst":http://www.transfirst.com/ | X | - | - | - | - | - | - |
 | "TrustCommerce":http://www.trustcommerce.com/ | X | X | X | X | X | X | X |
 | "USA ePay":http://www.usaepay.com/ | X | X | X | - | - | - | - |
