@@ -30,20 +30,20 @@ credit_card = ActiveMerchant::Billing::CreditCard.new(
 )
 
 if credit_card.valid?
-gateway = ActiveMerchant::Billing::AuthorizeNetGateway.new(
- :login  => LOGIN_ID,
- :password => TRANSACTION_KEY
-)
+  gateway = ActiveMerchant::Billing::AuthorizeNetGateway.new(
+   :login  => LOGIN_ID,
+   :password => TRANSACTION_KEY
+  )
 
-options = {:address => {}, :billing_address => billing_address}
-response = gateway.purchase(charge_amount, credit_card, options)
+  options = {:address => {}, :billing_address => billing_address}
+  response = gateway.purchase(charge_amount, credit_card, options)
 
-if response.success?
- puts "success!"
-else
- raise StandardError.new( response.message )
+  if response.success?
+   puts "success!"
+  else
+   raise StandardError.new( response.message )
+  end
 end
-end #missing end to if creditcard.valid?
 ```
 
 Some useful URLs:
