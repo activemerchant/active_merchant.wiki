@@ -20,13 +20,13 @@ billing_address = { :name => 'Bob Smith', :address1 => '123 Down the Road',
   :country => 'US', :zip => '23456', :phone => '(555)555-5555' }
 
 credit_card = ActiveMerchant::Billing::CreditCard.new(
-:number => number,
-:month => 10,
-:year => 2010,
-:first_name => 'Bob',
-:last_name => 'Smith',
-:verification_value => '111', #verification codes are now required
-:type => 'visa'
+  :number => number,
+  :month => 10,
+  :year => 2010,
+  :first_name => 'Bob',
+  :last_name => 'Smith',
+  :verification_value => '111', #verification codes are now required
+  :type => 'visa'
 )
 
 if credit_card.valid?
