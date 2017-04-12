@@ -39,9 +39,10 @@ The first step is usually getting a successful `purchase()` with the minimum num
 
  * @purchase(money, creditcard, options = {})@
  * @authorize(money, creditcard, options = {})@
- * @capture(money, identification, options = {})@
- * @void(identification, options = {})@
- * @credit(money, identification, options = {})@
+ * @capture(money, tx_reference, options = {})@
+ * @void(tx_reference, options = {})@
+ * @refund(money, tx_reference, options = {})@
+ * @credit(money, creditcard, options = {})@
  * @store(creditcard, options = {})@
 
 @money@ is an @Integer@ value in cents. The currency of the transaction is passed in using the @:currency@ option in the @options@ hash.
