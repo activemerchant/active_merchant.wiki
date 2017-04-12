@@ -62,18 +62,25 @@ h3. Setting the Money Format
 
 There are two different styles for formatting amounts in use:
 
- * @:dollars@ - The amount is formatted as a float dollar amount with two decimal places (Default)
+ * @:dollars@ - The amount is formatted as a float dollar amount with two decimal places
  * @:cents@ - The amount is formatted as an integer value in cents
 
 You set the money format using the class accessor @money_format@. For example:
 
 ```ruby
 class ProtxGateway < Gateway
-  self.money_format = :cents
+  self.money_format = :dollars
 end
 ```
 
-Setting the money format allows you to use the @amount@ method defined on the base gateway class.  Simply pass in the amount as an @Integer@ value in cents and the amount will be formatted appropriately. Please note that passing a @Money@ object is deprecated and will be removed from a future release.
+Setting the money format allows you to use the @amount@ method defined on the base gateway class.  Simply pass in the amount as an @Integer@ value in cents (which is what all AM public methods accept, independent of the underlying gateway requirements) and the amount will be formatted appropriately.
+
+```ruby
+# if self.money_format = :dollars, will set as 1.01
+post[:amount] = amount(101)
+```
+
+Please note that passing a @Money@ object is deprecated and will be removed from a future release.
 
 h3. Setting the Default Currency
 
