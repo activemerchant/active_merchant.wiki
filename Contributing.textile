@@ -1,5 +1,3 @@
-A quick overview of adding a new payment gateway to ActiveMerchant
-
 h1. Introduction 
 
 This is a brief guide to contributing new payment gateways to Active Merchant.  This guide includes instructions on checking out the source code, developing the new gateway, and finally contributing the new gateway back to the project.
@@ -33,26 +31,29 @@ Writing file test/unit/gateways/card_stream_test.rb
 Writing file test/remote_tests/remote_card_stream_test.rb
 </code></pre>
 
-At this point it is a good idea to look at other gateways in @lib/active_merchant/billing/gateways/@ and the remote tests in @test/remote_tests@ for examples. 
-
-The first step is usually getting a successful `purchase()` with the minimum number of required parameters.  Most gateways support some or all of the following operations, and the adapter should strive to implement all of them:
+This will generate an adapter with default implementations for the following methods:
 
  * @purchase(money, creditcard, options = {})@
  * @authorize(money, creditcard, options = {})@
  * @capture(money, tx_reference, options = {})@
  * @void(tx_reference, options = {})@
  * @refund(money, tx_reference, options = {})@
- * @credit(money, creditcard, options = {})@
- * @store(creditcard, options = {})@
 
-@money@ is an @Integer@ value in cents. The currency of the transaction is passed in using the @:currency@ option in the @options@ hash.
+These are the primary transactions that most gateways support (though there are other standard transactions described below, as well).
+
+The first step is usually getting a successful `purchase()` with the minimum number of required parameters. You can use the remote tests (see below) as a test harness.
 
 h3. Other methods
 
-There are also several other methods part of an adapter's public API that should be implemented, where possible. These include:
+There are also several other transactional methods part of an adapter's public API that should be implemented, where possible. These include:
 
- * @verify(creditcard, options = {})@ which verifies that a credit card is valid either by running and voiding a small-amount auth transaction, or invoking a gateway's verify feature if it's directly supported.
- * @scrub(transcript)@ which, given a text representation of the HTTP request/response to the gateway, replaces any sensitive values like the PAN, CVV, and gateway credentials with `[FILTERED]`.
+* @verify(creditcard, options = {})@ which verifies that a credit card is valid. This lets you verify that a payment method is valid before trying to run an actual transaction (which might be done at some later date). Some gateways support a verify-like call directly, but for ones that don't the adapter should run and void a small-amount auth transaction (which is the default implementation).
+* @credit(money, creditcard, options = {})@ which is like `refund`, but allows you to add money back to a card without having to reference a previous transaction.
+* @store(creditcard, options = {})@ adds/copies the payment method information to the gateway. Some gateways offer ta vault-like capability where a card can be stored for future use outside any one specific transaction.
+
+There are also a few non-transactional methods part of an adapter's public API that should always be implemented:
+
+* @scrub(transcript)@ which, given a text representation of the HTTP request/response to the gateway, replaces any sensitive values like the PAN, CVV, and gateway credentials with `[FILTERED]`.
 * @supports_scrubbing?@ returns @true@ if @scrub@ is implemented.
 
 h2. Base Gateway Class
@@ -61,7 +62,7 @@ The base Gateway class provides a lot of helpful methods that will save you effo
 
 h3. Setting the Money Format
 
-There are two different styles for formatting amounts in use:
+The @money@ value used in all methods is an @Integer@ value in cents (even if the gateway API uses decimal format). There are two different styles for formatting amounts in use:
 
  * @:dollars@ - The amount is formatted as a float dollar amount with two decimal places
  * @:cents@ - The amount is formatted as an integer value in cents
@@ -92,6 +93,8 @@ class ProtxGateway < Gateway
   self.default_currency = 'GBP'
 end
 ```
+
+Transactions can specify a currency override by using the @:currency@ option in the @options@ hash.
 
 h3. Setting the Gateway's Metadata
 
