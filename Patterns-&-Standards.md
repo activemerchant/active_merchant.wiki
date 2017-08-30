@@ -129,6 +129,7 @@ Gateway-specific options hash, that nevertheless has some standard keys:
 - `:shipping_address`
 - `:ip`
 - `:email`
+- `:phone`
 - `:order_id`
 - `:currency`
 
