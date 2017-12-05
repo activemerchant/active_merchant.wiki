@@ -100,7 +100,7 @@ h3. Setting the Gateway's Metadata
 
 Each gateway contains metadata, which are available as class accessors. The metadata is needed for generating documentation, and for intelligent display within applications such as "Shopify":http://shopify.info. Please determine these values from the gateway documentation or by contacting their support directly.
 
- * @Gateway.supported_countries@ - sets the countries of _merchants_ the gateway supports in [ISO 3166-1-alpha-2 code](http://www.iso.org/iso/country_codes/iso_3166_code_lists/english_country_names_and_code_elements.htm)
+ * @Gateway.supported_countries@ - sets the countries of _merchants_ the gateway supports in "ISO 3166-1-alpha-2 code":http://www.iso.org/iso/country_codes/iso_3166_code_lists/english_country_names_and_code_elements.htm
  * @Gateway.supported_cardtypes@ - sets the card types supported by the gateway. 
  * @Gateway.homepage_url@ - sets the homepage URL of the payment gateway.
  * @Gateway.display_name@ - sets the name of the gateway for display purposes, such as generating documentation.
