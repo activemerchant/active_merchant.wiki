@@ -9,7 +9,7 @@ When in doubt, the link is for the US version of the gateway.
 h1. Features by Gateway
 
 | *Name* | *Purchase* | *Authorize* | *Capture* | *Void* | *Credit* | *Recurring* | *Card Store* |
-| "Authorize.net":http://www.authorize.net/ | X | X | X | X | X | X | - |
+| "Authorize.net":http://www.authorize.net/ | &#9986; | X | X | X | X | X | - |
 | "Authorize.Net CIM":http://www.authorize.net/ | X | X | X | X | X | - | X |
 | "Balanced":https://www.balancedpayments.com/ | X | X | X | X | X | - | X |
 | "Beanstream.com":http://www.beanstream.com/ | X | X | X | - | - | - | X |
