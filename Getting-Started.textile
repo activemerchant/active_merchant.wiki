@@ -47,4 +47,4 @@ end
 ```
 
 Some useful URLs:
-"http://www.codyfauser.com/2008/1/17/paypal-express-payments-with-activemerchant":http://www.codyfauser.com/2008/1/17/paypal-express-payments-with-activemerchant -- can we get an updated link to the article?
+"http://www.gotripod.com/ruby-on-rails-paypal-express-recurring-payments-using-active-merchant":http://www.gotripod.com/ruby-on-rails-paypal-express-recurring-payments-using-active-merchant
