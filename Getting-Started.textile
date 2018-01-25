@@ -3,7 +3,7 @@ Using AM is fairly straightforward, and the "RDOC":http://activemerchant.rubyfor
 
 First note that AM is (mostly) unrelated to Rails, it's a payment interface and your application needs to handle the actual collection of customer details and the whole order process.  AM will only help you with interfacing to the payment gateway and taking payments (and interpreting the gateway reply)
 
-OK, so assuming you have built some application which has somehow captured the customers billing details and credit card info, a simple example to bill that customer would be as follow:
+OK, so assuming you have built some application which has somehow captured the customers billing details and credit card info, a simple example to bill that customer would be as follows:
 
 ```ruby
 require 'active_merchant'
