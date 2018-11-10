@@ -49,7 +49,7 @@ There are also several other transactional methods part of an adapter's public A
 
 * @verify(creditcard, options = {})@ which verifies that a credit card is valid. This lets you verify that a payment method is valid before trying to run an actual transaction (which might be done at some later date). Some gateways support a verify-like call directly, but for ones that don't the adapter should run and void a small-amount auth transaction (which is the default implementation).
 * @credit(money, creditcard, options = {})@ which is like `refund`, but allows you to add money back to a card without having to reference a previous transaction.
-* @store(creditcard, options = {})@ adds/copies the payment method information to the gateway. Some gateways offer ta vault-like capability where a card can be stored for future use outside any one specific transaction.
+* @store(creditcard, options = {})@ adds/copies the payment method information to the gateway. Some gateways offer a vault-like capability where a card can be stored for future use outside any one specific transaction.
 
 There are also a few non-transactional methods part of an adapter's public API that should always be implemented:
 
