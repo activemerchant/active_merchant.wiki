@@ -5,7 +5,7 @@ Moving forward, especially for 3DS2-specific options, we are adopting the follow
 * `:eci`
     * *E-Commerce Indicator*
 * `:cavv`
-    * *Authorization Value (CAVV for Visa, AAV/UCAF for Mastercard)*
+    * *Authentication Value (CAVV for Visa, AAV/UCAF for Mastercard)*
 * `:ds_transaction_id`
     * *3DS 2.0 Directory Server Transaction ID*
 * `:xid`
