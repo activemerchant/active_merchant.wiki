@@ -189,7 +189,7 @@ The address is a hash with the following keys:
 
 h3. 3DS Options
 
-Optionally, a gateway action may accept an @:three_d_secure@ options hash holds 3DS-specific options and may contain the following fields (which are required or optional are gateway-specific):
+Optionally, a gateway action may accept an @:three_d_secure@ options hash containing 3DS-specific options that may contain the following fields:
 
  * @:version@
  * @:eci@
