@@ -187,6 +187,18 @@ The address is a hash with the following keys:
  * @:zip@
  * @:phone@
 
+h3. 3DS Options
+
+Optionally, a gateway action may accept an @:three_d_secure@ options hash holds 3DS-specific options and may contain the following fields (which are required or optional are gateway-specific):
+
+ * @:version@
+ * @:eci@
+ * @:cavv@
+ * @:ds_transaction_id@
+ * @:xid@
+
+Please see the "Standardized 3DS Fields":https://github.com/activemerchant/active_merchant/wiki/Standardized-3DS-Fields page for an expanded discussion of our established conventions for passing 3DS options to a gateway.
+
 h3. Example
 
 A complete @options@ hash might be:
