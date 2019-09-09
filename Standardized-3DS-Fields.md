@@ -10,6 +10,12 @@ Moving forward, especially for 3DS2-specific options, we are adopting the follow
     * *3DS 2.0 Directory Server Transaction ID*
 * `:xid`
     * *3DS 1.0 Directory Server Transaction ID*
+* `:cavv_algorithm`
+    * *Authentication Value algorithm*
+* `:directory_response_status`
+    * *3D Secure directory server TransStatus response*
+* `:authentication_response_status`
+    * *3D Secure authentication TransStatus response*
 
 Note that some gateways may need both a `ds_transaction_id` and `xid` as distinct values, but some will only require the former for 3DS2-authenticated calls. Not all gateways will require all fields, but anytime one accepts or requires one of these fields, we will use these standard field names on the user-facing API of ActiveMerchant.
 
@@ -26,7 +32,10 @@ gateway.purchase(
    eci: '02',
    cavv: 'jJ81HADVRtXfCBATEp01CJUAAAA=',
    ds_transaction_id: '97267598-FAE6-48F2-8083-C23433990FBC',
-   xid: '00000000000000000501'
+   xid: '00000000000000000501',
+   cavv_algorithm: '1',
+   directory_response_status: 'Y',
+   authentication_response_status: 'Y'
   }
 )
 ```
