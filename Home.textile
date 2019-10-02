@@ -7,7 +7,7 @@ If you are interested in adding support for other gateways please refer to the [
 Some articles of interest:
 
     * [[Contributing]]
-    * [[GatewayFeatureMatrix]]
+    * [[Gateway Feature Matrix]]
     * [[GatewaysVsIntegrations]]
     * [[Getting-Started]]
 
