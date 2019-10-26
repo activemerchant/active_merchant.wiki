@@ -16,12 +16,12 @@ h1. Features by Gateway
 | "Braintree":http://www.braintreepaymentsolutions.com/ | X | X | X | X | - | - | X |
 | "CardStream":http://www.cardstream.com/ | X | - | - | X | X | - | - |
 | "CyberSource":http://www.cybersource.com/ | X | X | X | X | X | - | - |
-| "DataCash":http://www.datacash.com/ | X | X | X | X | X | - | - |
 | "Efsnet":http://www.concordefsnet.com/ | X | X | X | X | X | - | - |
 | "eWAY":http://www.eway.com.au/ | X | X | X | X | - | - | X |
 | "E-xact":http://www.e-xact.com/ | X | X | X | - | X | - | - |
 | "Fat Zebra":https://www.fatzebra.com.au/ | X | - | - | - | X | - | X |
 | "LinkPoint":http://www.linkpoint.com/ | X | X | X | X | X | X | - |
+| "Mastercard (DataCash)":https://www.mastercard.com/gateway.html | X | X | X | X | X | - | - |
 | "MONEI":http://www.monei.net/ | X | X | X | X | - | - | - |
 | "Moneris":http://www.monerisusa.com/ | X | X | X | X | X | - | - |
 | NETBANX by Optimal Payments | X | X | X | X | X | X | X |
