@@ -10,6 +10,8 @@ Moving forward, especially for 3DS2-specific options, we are adopting the follow
     * *3DS 2.0 Directory Server Transaction ID*
 * `:xid`
     * *3DS 1.0 Directory Server Transaction ID*
+* `:enrolled`
+    * *3DS 1.0 enrollment response from the VERes message from the Directory Server*
 * `:cavv_algorithm`
     * *Authentication Value algorithm*
 * `:directory_response_status`
