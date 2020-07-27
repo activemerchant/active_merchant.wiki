@@ -23,7 +23,7 @@ h1. Features by Gateway
 | "LinkPoint":http://www.linkpoint.com/ | X | X | X | X | X | X | - |
 | "Mastercard (DataCash)":https://www.mastercard.com/gateway.html | X | X | X | X | X | - | - |
 | "MONEI":http://www.monei.net/ | X | X | X | X | - | - | - |
-| "Moneris":http://www.monerisusa.com/ | X | X | X | X | X | - | - |
+| "Moneris":http://www.monerisusa.com/ | X | X | X | X | X | - | X |
 | NETBANX by Optimal Payments | X | X | X | X | X | X | X |
 | "NETbilling":http://www.netbilling.com/ | X | X | X | - | - | - | - |
 | "NetRegistry":http://www.netregistry.com.au/ | X | X | X | - | X | - | - |
