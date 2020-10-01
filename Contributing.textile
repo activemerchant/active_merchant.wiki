@@ -231,7 +231,7 @@ To run tests:
 
 <pre><code>
 $ bundle install
-$ bundle exec rake test:units   #Should all be passing
+$ bundle exec rake test:local   #Runs `test:units` and `rubocop`. All these tests should pass.
 $ bundle exec rake test:remote  #Will not pass without updating test/fixtures.yml with credentials
 </code></pre>
 
