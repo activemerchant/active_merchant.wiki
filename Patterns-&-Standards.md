@@ -96,7 +96,7 @@ While it's OK to pass along basic customer information for update in the options
 Puts funds directly onto a supported payment method. Typically hard to get approval for usage.
 
 ```ruby
-def general_credit(amount, payment_method, options={}) #=> Response
+def credit(amount, payment_method, options={}) #=> Response
 ```
 
 Arguments:
