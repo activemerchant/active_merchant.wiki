@@ -8,6 +8,8 @@ Moving forward, especially for 3DS2-specific options, we are adopting the follow
     * *Authentication Value (CAVV for Visa, AAV/UCAF for Mastercard)*
 * `:ds_transaction_id`
     * *3DS 2.0 Directory Server Transaction ID*
+* `:acs_transaction_id`
+    * *Access Control Server Transaction ID*
 * `:xid`
     * *3DS 1.0 Directory Server Transaction ID*
 * `:enrolled`
