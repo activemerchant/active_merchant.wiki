@@ -1,5 +1,3 @@
-# New to Ruby?
-
 ## Ruby Resources
 
 Ruby's home page contains links to a variety of resources for those new to the language:
