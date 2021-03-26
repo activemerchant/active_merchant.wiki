@@ -296,6 +296,40 @@ _This will push the branch with your changes to github._
 
 Then you just have to log into github, switch to your branch and click the Pull Request button. This will let us know about your changes so that we can apply your code to the project. For more information on pull requests with github check out the "help page on the subject":https://help.github.com/articles/using-pull-requests.
 
+## PR Submission Template
+Once you’ve confirmed that your submission meets the above requirements, you can use the following template for your commit message before submitting your pull request:
+<pre><code>
+# Short Summary: #####################
+
+# ^^^ Line above intentionally left blank
+# Full Description: ##########################
+
+# Successful Test Summary
+</code></pre>
+
+**Short Summary** should begin with the name of your new gateway and a brief summary of what’s included in the PR.
+
+**Full Description** should include additional details of what’s included such as the different methods built out for your new gateway. 
+
+**Successful Test Summary** should include the results of running local, unit and remote tests.
+
+Here’s an example of what that looks like filled out: 
+
+<pre><code>
+AwesomesauceGateway: Integration of new Awesomesauce Gateway
+
+Integrate new AwesomesauceGateway with the following methods: authorize, verify, capture, refund, etc.
+
+Test Summary
+Local: 4650 tests, 73149 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+Unit: 71 tests, 372 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+Remote: 94 tests, 361 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+</code></pre>
+
+
 h2. Miscellaneous
 
 All submissions should:
@@ -308,3 +342,4 @@ All submissions should:
 - **XML**: use Nokogiri for generating and parsing XML.
 - **JSON**: use `JSON` in the standard library to parse and generate JSON.
 - Do not update the CHANGELOG, or the `ActiveMerchant::VERSION` constant.
+***
