@@ -15,9 +15,9 @@ h2. Getting Started
 h3. Download the Source
 
 ```bash
-git clone git://github.com/activemerchant/active_merchant.git
-cd ./active_merchant
-bundle install
+$ git clone git://github.com/activemerchant/active_merchant.git
+$ cd ./active_merchant
+$ bundle install
 ```
 
 h3. Generating the Gateway Skeleton
@@ -25,7 +25,7 @@ h3. Generating the Gateway Skeleton
 All new gateways should use the gateway generator to create their implementation. From the root directory of Active Merchant, run (replace @CardStream@ with the name of your gateway):
 
 ```bash
-> script/generate gateway card_stream
+$ script/generate gateway card_stream
 Writing file lib/active_merchant/billing/gateways/card_stream.rb
 Writing file test/unit/gateways/card_stream_test.rb
 Writing file test/remote_tests/remote_card_stream_test.rb
@@ -302,7 +302,7 @@ Once you have finished building your gateway and you have pushed all of your cha
 # Select your @add_my_new_gateway@ branch from the branch dropdown.
 # Click on @Pull Request@.
 # On the @Compare Changes@ page you should be able to see that you are comparing branches across forks. For the @base repository@ you should select @active_merchant/active_merchant@ and the @base branch@ should be @master@. For @head repository@ select @YOUR-GITHUB-USERNAME/active_merchant@ and for the @compare@ branch select your @add_my_new_gateway@ branch.
-# Click on @Create Pull Request@.
+# Click on @Create Pull Request@. Please use the "PR Submission Template":https://github.com/activemerchant/active_merchant/wiki/Contributing/_edit#pr-submission-template provided in this wiki when creating your PR.
 # You should be able to see the Pull Request you just opened with the official project at "https://github.com/active_merchant/active_merchant/pulls":https://github.com/active_merchant/active_merchant/pulls
 
 (More detailed instructions on how to use GitHub to create a PR from a fork, including screenshots, can be found "here":https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork.)
@@ -313,26 +313,26 @@ h2. Rebasing After Review
 
 Once you have opened a PR according to the guidelines above, an ActiveMerchant maintainer will pull down your branch, run tests, review your changes, and ask you to make adjustments if necessary. When your PR has been approved, you will be asked to rebase your branch with master and squash your branch down to one commit. To rebase your branch, make sure that your local master branch is up to date:
 
-<pre><code>git checkout master
-git pull upstream master
-git checkout add_my_new_gateway
-git rebase upstream/master</code></pre>
+<pre><code>$ git checkout master
+$ git pull upstream master
+$ git checkout add_my_new_gateway
+$ git rebase upstream/master</code></pre>
 
 Then run all of your tests again to make sure everything is still passing:
 
-<pre><code>bundle exec rake test:local
-ruby -Itest test/unit/gateways/my_new_gateway_test.rb
-ruby -Itest test/remote/gateways/remote_my_new_gateway_test.rb</code></pre>
+<pre><code>$ bundle exec rake test:local
+$ ruby -Itest test/unit/gateways/my_new_gateway_test.rb
+$ ruby -Itest test/remote/gateways/remote_my_new_gateway_test.rb</code></pre>
 
 Finally, use an interactive rebase to squash all of your commits into one commit (if your branch only has one commit, this step is not necessary):
 
-<pre><code>git rebase -i master</code></pre>
+<pre><code>$ git rebase -i master</code></pre>
 
 More detailed instructions on how to squash your commits (and about rebasing in general) can be found "here":https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History#_squashing.
 
 Once you have completed the above steps, you should have a local branch that has been squashed down to one commit, is up-to-date with ActiveMerchant’s official repository, and has a green test suite. You can now push to the branch on your fork where you opened the PR:
 
-<pre><code>git push origin add_my_new_gateway</code></pre>
+<pre><code>$ git push origin add_my_new_gateway</code></pre>
 
 Our maintainers will see that you have updated your submission, and once your work has received final approval we will merge it into the project. Thank you for your contribution!
 
@@ -359,8 +359,7 @@ h2. PR Submission Template
 
 Once you’ve confirmed that your submission meets the above requirements, you can use the following template for your commit message before submitting your pull request:
 
-<pre><code>
-#Short Summary: #####################
+<pre><code>#Short Summary: #####################
 
 #Line above intentionally left blank
 #Full Description: ##########################
@@ -376,8 +375,7 @@ Once you’ve confirmed that your submission meets the above requirements, you c
 
 Here’s an example of what that looks like filled out: 
 
-<pre><code>
-AwesomesauceGateway: Integration of new Awesomesauce Gateway
+<pre><code>AwesomesauceGateway: Integration of new Awesomesauce Gateway
 
 Integrate new AwesomesauceGateway with the following methods: authorize, verify, capture, refund, etc.
 
