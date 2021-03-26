@@ -296,15 +296,17 @@ _This will push the branch with your changes to github._
 
 Then you just have to log into github, switch to your branch and click the Pull Request button. This will let us know about your changes so that we can apply your code to the project. For more information on pull requests with github check out the "help page on the subject":https://help.github.com/articles/using-pull-requests.
 
-## PR Submission Template
+h2. PR Submission Template
+
 Once you’ve confirmed that your submission meets the above requirements, you can use the following template for your commit message before submitting your pull request:
+
 <pre><code>
-# Short Summary: #####################
+#Short Summary: #####################
 
-# ^^^ Line above intentionally left blank
-# Full Description: ##########################
+#Line above intentionally left blank
+#Full Description: ##########################
 
-# Successful Test Summary
+#Successful Test Summary
 </code></pre>
 
 **Short Summary** should begin with the name of your new gateway and a brief summary of what’s included in the PR.
