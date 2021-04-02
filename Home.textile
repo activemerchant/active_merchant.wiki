@@ -12,6 +12,7 @@ Some articles of interest:
     * [[Contributing]]
     * [[New to Ruby?]]
     * "Patterns and Standards":https://github.com/activemerchant/active_merchant/wiki/Patterns-&-Standards
+    * "Standardized 3DS Fields":https://github.com/activemerchant/active_merchant/wiki/Standardized-3DS-Fields
 
 A blog post about developing integrations (instead of gateways) for a payment provider: "Understanding Active Merchant Integrations":http://blog.kiskolabs.com/post/22374612968/understanding-active-merchant-integrations
 
