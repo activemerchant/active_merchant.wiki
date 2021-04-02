@@ -274,4 +274,5 @@ $ DEBUG_ACTIVE_MERCHANT=true ruby -Itest test/remote/gateways/remote_nab_transac
 ...
 ```
 
-Ready to "contribute your gateway"?:https://github.com/activemerchant/active_merchant/wiki/Submitting-Your-Gateway
+
+Ready to "contribute your gateway":https://github.com/activemerchant/active_merchant/wiki/Submitting-Your-Gateway ?
