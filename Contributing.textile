@@ -225,4 +225,6 @@ h2. Testing and Submitting Your Gateway
 
 Make sure to "test your gateway":https://github.com/activemerchant/active_merchant/wiki/Testing-Your-Gateway before contributing!
 
+Examples of suggested gateways and tests are "here":https://github.com/activemerchant/active_merchant/wiki/Gateway-Integration-and-Test-Examples .
+
 Ready to "contribute your gateway":https://github.com/activemerchant/active_merchant/wiki/Submitting-Your-Gateway ?
