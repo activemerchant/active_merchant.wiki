@@ -1,17 +1,18 @@
-Active Merchant is a payment abstraction library sponsored by Shopify and written by Tobias Luetke, Cody Fauser and contributors. It is currently used in production at Shopify, a SaaS company that spawned the initial project and library.
+Active Merchant is an extraction from the e-commerce software solution Shopify. Shopify's requirements for a simple and unified API to access dozens of different payment gateways with very different internal APIs was the chief principle in designing the library.
 
-The aim is to create a Rails-esque payment processor library that feels natural to ruby users while extracting as many parts as possible from the user to offer a consistent interface regardless of the gateway selected.
+Active Merchant has been in production use since June 2006 and is now used in most modern Ruby applications which deal with financial transactions. It was developed for usage in Ruby on Rails web applications and integrates seamlessly as a plugin but it also works excellently as a stand alone library.
+
+It is maintained by the Shopify and Spreedly teams, with much help from an ever-growing set of contributors.
 
 If you are interested in adding support for other gateways please refer to the [[Contributing]] document.
 
 Some articles of interest:
 
+    * "Getting Started":https://github.com/activemerchant/active_merchant/wiki/Getting-Started
     * [[Contributing]]
     * [[New to Ruby?]]
-    * [[Gateway Feature Matrix]]
-    * [[GatewaysVsIntegrations]]
-    * [[Getting-Started]]
+    * "Patterns and Standards":https://github.com/activemerchant/active_merchant/wiki/Patterns-&-Standards
 
 A blog post about developing integrations (instead of gateways) for a payment provider: "Understanding Active Merchant Integrations":http://blog.kiskolabs.com/post/22374612968/understanding-active-merchant-integrations
 
-See also [[http://www.activemerchant.org]] which has links to the mailing list, etc.
+See also [[http://www.activemerchant.org]] which has links to the mailing list, etc. This website is not updated regularly but contains a repository of useful information.
