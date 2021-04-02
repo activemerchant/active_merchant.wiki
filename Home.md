@@ -6,14 +6,14 @@ It is maintained by the Shopify and Spreedly teams, with much help from an ever-
 
 If you are interested in adding support for other gateways please refer to the [[Contributing]] document.
 
-Some articles of interest:
+Some articles of note:
 
-    * "Getting Started":https://github.com/activemerchant/active_merchant/wiki/Getting-Started
-    * [[Contributing]]
-    * [[New to Ruby?]]
-    * "Patterns and Standards":https://github.com/activemerchant/active_merchant/wiki/Patterns-&-Standards
-    * "Standardized 3DS Fields":https://github.com/activemerchant/active_merchant/wiki/Standardized-3DS-Fields
+* [Getting Started](https://github.com/activemerchant/active_merchant/wiki/Getting-Started)
+* [[Contributing]]
+* [[New to Ruby?]]
+* [Patterns and Standards](https://github.com/activemerchant/active_merchant/wiki/Patterns-&-Standards)
+* [Standardized 3DS Fields](https://github.com/activemerchant/active_merchant/wiki/Standardized-3DS-Fields)
 
-A blog post about developing integrations (instead of gateways) for a payment provider: "Understanding Active Merchant Integrations":http://blog.kiskolabs.com/post/22374612968/understanding-active-merchant-integrations
+A blog post about developing integrations (instead of gateways) for a payment provider: [Understanding Active Merchant Integrations](http://blog.kiskolabs.com/post/22374612968/understanding-active-merchant-integrations)
 
-See also [[http://www.activemerchant.org]] which has links to the mailing list, etc. This website is not updated regularly but contains a repository of useful information.
+See also [http://www.activemerchant.org](http://www.activemerchant.org) which has links to the mailing list, etc. This website is not updated regularly but contains a repository of useful information.
