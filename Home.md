@@ -6,10 +6,16 @@ It is maintained by the Shopify and Spreedly teams, with much help from an ever-
 
 If you are interested in adding support for other gateways please refer to the [[Contributing]] document.
 
-Some articles of note:
+### Steps for Submitting to Active Merchant
 
-* [Getting Started](https://github.com/activemerchant/active_merchant/wiki/Getting-Started)
+* [[Getting Started]]
 * [[Contributing]]
+* [[Testing Your Gateway]]
+* [[Submitting Your Gateway]]
+
+### References
+
+* [[Gateway Integration and Test Examples]]
 * [[New to Ruby?]]
 * [Patterns and Standards](https://github.com/activemerchant/active_merchant/wiki/Patterns-&-Standards)
 * [Standardized 3DS Fields](https://github.com/activemerchant/active_merchant/wiki/Standardized-3DS-Fields)
