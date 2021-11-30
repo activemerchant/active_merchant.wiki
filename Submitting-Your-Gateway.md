@@ -97,7 +97,9 @@ Once you’ve confirmed that your submission meets the above requirements, you c
 # ^^^ Line above intentionally left blank
 # Full Description: ##########################
 
+
 # Successful Test Summary
+
 ```
 
 **Short Summary** should begin with the name of your new gateway and a brief summary of what’s included in the PR.
