@@ -93,6 +93,7 @@ Once you’ve confirmed that your submission meets the above requirements, you c
 ```
 # Short Summary: #####################
 
+
 # ^^^ Line above intentionally left blank
 # Full Description: ##########################
 
