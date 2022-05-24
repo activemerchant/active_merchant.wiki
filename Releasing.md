@@ -4,4 +4,4 @@ To release a new version:
 2. Tag version (`git tag vx.x.x`)
 3. Push to master with the tag (`git push origin master --tags`)
 4. Create a new release here https://github.com/activemerchant/active_merchant/releases/new
-5. Push a new version to rubygems using your private key
+5. Click the `Deploy` button in [Shipit](https://shipit.shopify.io/activemerchant/active_merchant/production) for your release commit
