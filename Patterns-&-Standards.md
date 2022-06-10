@@ -121,6 +121,19 @@ Currently supported instruments:
 - `String`/[`token`](#token): Representation of a payment method tokenized via [`store`](#store)
 - `String`/[`identifier`](#identifier): Representation of a previous transaction that can be transacted against ("reference transaction")
 
+#### `CreditCard` attributes
+
+Card specific data should only come from the `CreditCard` object when executing transactions.
+
+```ruby
+CreditCard.number
+CreditCard.first_name
+CreditCard.last_name
+CreditCard.verfication_value
+CreditCard.month
+CreditCard.year
+```
+
 ### `options`
 
 Gateway-specific options hash, that nevertheless has some standard keys:
